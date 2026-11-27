@@ -1,0 +1,6 @@
+VCD info: dumpfile bcd_adder_waveform.vcd opened for output.
+PASS Test Case 1: 3 + 4 + 0 = 7, seg = 1111000
+PASS Test Case 2: 5 + 5 + 0 = 10, seg = 1000000
+PASS Test Case 3: 9 + 9 + 1 = 19, seg = 0010000
+PASS: directed cases, all 16 decoder inputs, and 200 valid BCD combinations.
+tb_top_bcd_adder.sv:116: $finish called at 219 (1s)

@@ -31,25 +31,30 @@ the raw binary sum is not a valid BCD digit, otherwise `4'd0`. `bcd_cout` is
 
 ## Simulation and waveform viewing
 
-The self-checking testbench validates these directed cases before exhaustively
-testing all 200 valid BCD input combinations (`A` and `B` from 0 to 9, with
-`Cin` equal to 0 or 1):
+The self-checking testbench validates these directed cases and checks all 16
+possible inputs to the 7-segment decoder before exhaustively testing all 200
+valid BCD input combinations (`A` and `B` from 0 to 9, with `Cin` equal to 0
+or 1):
 
 1. `3 + 4 + 0 = 7`
 2. `5 + 5 + 0 = 10` (BCD correction)
 3. `9 + 9 + 1 = 19` (maximum input case)
-4. Invalid BCD value `12` to the 7-segment decoder (all segments off)
+4. Decoder digits `0`–`9` and invalid BCD values `10`–`15` (all segments off)
 
-Compile and run with Icarus Verilog:
+Compile and run with Icarus Verilog on Ubuntu:
 
-```powershell
-iverilog -g2012 -s tb_top_bcd_adder -o bcd_adder_test.vvp adder_4bit.sv correction_logic.sv decoder_7seg.sv top_bcd_adder.sv tb_top_bcd_adder.sv
-vvp bcd_adder_test.vvp
+```bash
+set -o pipefail
+iverilog -g2012 -s tb_top_bcd_adder -o /tmp/bcd_adder_test.vvp \
+  adder_4bit.sv correction_logic.sv decoder_7seg.sv \
+  top_bcd_adder.sv tb_top_bcd_adder.sv
+vvp /tmp/bcd_adder_test.vvp | tee phase1_simulation.log
 ```
 
-The simulation writes `bcd_adder_waveform.vcd`. Open it in GTKWave:
+The successful run is recorded in `phase1_simulation.log`. The simulation also
+writes `bcd_adder_waveform.vcd`. Open it in GTKWave:
 
-```powershell
+```bash
 gtkwave bcd_adder_waveform.vcd
 ```
 
