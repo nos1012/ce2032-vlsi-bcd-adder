@@ -1,0 +1,27 @@
+* NGSPICE file created from full_adder.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt nand2_euler A B Y VDD GND
+M1000 GND B a_36_40# Gnd nfet w=3u l=1u
++  ad=33p pd=28u as=15p ps=13u
+M1001 VDD A Y VDD pfet w=3u l=1u
++  ad=15p pd=13u as=21p ps=20u
+M1002 Y B VDD VDD pfet w=3u l=1u
++  ad=33p pd=28u as=15p ps=13u
+M1003 a_36_40# A Y Gnd nfet w=3u l=1u
++  ad=15p pd=13u as=21p ps=20u
+.ends
+
+.subckt full_adder A B CI S CO VDD GND
+Xnand2_euler_0 A B NAB VDD GND nand2_euler
+Xnand2_euler_1 A NAB NA_NAB VDD GND nand2_euler
+Xnand2_euler_2 NAB B NB_NAB VDD GND nand2_euler
+Xnand2_euler_3 NA_NAB NB_NAB P VDD GND nand2_euler
+Xnand2_euler_4 P CI NPCI VDD GND nand2_euler
+Xnand2_euler_5 P NPCI NP_NPCI VDD GND nand2_euler
+Xnand2_euler_6 CI NPCI NCI_NPCI VDD GND nand2_euler
+Xnand2_euler_7 NP_NPCI NCI_NPCI S VDD GND nand2_euler
+Xnand2_euler_8 NAB NPCI CO VDD GND nand2_euler
+.ends
+
