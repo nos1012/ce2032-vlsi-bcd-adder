@@ -1,0 +1,29 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * independent le reference: unit inverter wn=1.5um, wp=3um, l=1um.
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                          5
+in                                           0
+y10                                          5
+y40                                          5
+vin#branch                                   0
+vdd#branch                          -1.002e-11
+
+ Reference value :  5.88910e-08
+No. of Data Rows : 30026
+fall10              =  3.425362e-11 targ=  1.008425e-08 trig=  1.005000e-08
+fall40              =  8.049493e-11 targ=  1.013049e-08 trig=  1.005000e-08
+rise10              =  3.884439e-11 targ=  3.018884e-08 trig=  3.015000e-08
+rise40              =  9.237483e-11 targ=  3.024237e-08 trig=  3.015000e-08
+Note: Simulation executed from .control section 

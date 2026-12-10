@@ -1,0 +1,23 @@
+* Exploratory carry-only sizing; baseline capacitance retained, not layout PEX.
+.include "rc_work/carry_chain_width_trial.spice"
+.model nfet NMOS (LEVEL=1 VTO=0.7 KP=120u LAMBDA=0.02)
+.model pfet PMOS (LEVEL=1 VTO=-0.7 KP=50u LAMBDA=0.02)
+VDD_SRC vdd 0 5
+VCI ci 0 PULSE(0 5 10n 0.1n 0.1n 30n 60n)
+XFA0 0 vdd ci s0 c1 vdd 0 full_adder_bit0
+XFA1 0 vdd c1 s1 c2 vdd 0 full_adder_bit1
+XFA2 0 vdd c2 s2 c3 vdd 0 full_adder_bit2
+XFA3 0 vdd c3 s3 co vdd 0 full_adder_bit3
+CL co 0 20f
+.control
+tran 0.005n 80n
+meas tran carry_rise trig v(ci) val=2.5 rise=1 targ v(co) val=2.5 rise=1
+meas tran carry_fall trig v(ci) val=2.5 fall=1 targ v(co) val=2.5 fall=1
+meas tran sum_fall trig v(ci) val=2.5 rise=1 targ v(s3) val=2.5 fall=1
+meas tran sum_rise trig v(ci) val=2.5 fall=1 targ v(s3) val=2.5 rise=1
+meas tran co_high find v(co) at=35n
+meas tran co_low find v(co) at=65n
+meas tran sum_low find v(s3) at=35n
+meas tran sum_high find v(s3) at=65n
+.endc
+.end

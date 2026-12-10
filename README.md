@@ -122,6 +122,17 @@ This single script automatically runs all 4 physical verification stages:
 3. **Netgen LVS**: Graph-matching comparison between schematic and extracted physical layout.
 4. **Post-layout Ngspice Simulation**: Evaluates transient propagation delays with extracted layout parasitics.
 
+### 4. Phase IV: Logical Effort and Post-Layout Characterization
+
+See [Phase IV documentation](phase4/README.md) for the analytical derivations,
+DRC/LVS-clean sized full-adder layout, extracted transient simulations,
+four-bit carry-chain tests, and RC extraction diagnostics.
+
+The educational prototype is ready for the Phase III ASIC flow. The detailed
+RC extraction remains experimental; the actual top-level BCD critical path
+must be confirmed by Phase III post-route STA. Width-only carry sizing is a
+sensitivity experiment, not an optimized physical layout.
+
 ---
 
 ## 📊 Summary of Phase Verification Results

@@ -1,0 +1,403 @@
+scale 1000 1000 50
+rnode "NB_NAB.t2" 0 0.651412 294 43 0
+rnode "NB_NAB.t1" 0 0.585543 294 85 0
+rnode "NB_NAB.n0" 0 13.4139 310 69 0
+rnode "NB_NAB.t4" 0 4.02412 447 43 0
+rnode "NB_NAB.t3" 0 0.724961 447 85 0
+rnode "NB_NAB" 0 15.8173 10 207 0
+rnode "NB_NAB.n1" 0 128.647 310 210 0
+rnode "NB_NAB.t0" 0 1.04899 318 85 0
+rnode "NB_NAB.n2" 0 8.8466 290 69 0
+resist "NB_NAB.n2" "NB_NAB.t1" 5.978
+resist "NB_NAB.t4" "NB_NAB.t3" 105
+resist "NB_NAB.n1" "NB_NAB.t4" 38.729
+resist "NB_NAB" "NB_NAB.n1" 1.7
+resist "NB_NAB.n1" "NB_NAB.n0" 2.153
+resist "NB_NAB.n0" "NB_NAB.t0" 11.315
+resist "NB_NAB.n0" "NB_NAB.n2" 0.27
+resist "NB_NAB.n2" "NB_NAB.t2" 6.079
+killnode "a_36_40#"
+rnode "a_36_40.t0" 0 0 56 43 0
+rnode "a_36_40.t1" 0 0 36 43 0
+resist "a_36_40.t0" "a_36_40.t1" 12.666
+killnode "a_1076_40#"
+rnode "a_1076_40.t0" 0 0 1096 43 0
+rnode "a_1076_40.t1" 0 0 1076 43 0
+resist "a_1076_40.t0" "a_1076_40.t1" 12.666
+rnode "CO.t0" 0 0.353739 1098 85 0
+rnode "CO.t1" 0 0.197456 1074 85 0
+rnode "CO.t2" 0 0.219668 1074 43 0
+rnode "CO.n0" 0 2.98324 1070 69 0
+rnode "CO.n1" 0 5.80803 1090 69 0
+rnode "CO" 0 18.3353 10 267 0
+rnode "CO.n2" 0 22.8191 1090 270 0
+rnode "CO" 0 1.63351 1172 267 0
+resist "CO.n1" "CO.n0" 0.27
+resist "CO" "CO.n2" 0.464
+resist "CO.n2" "CO.n1" 3.213
+resist "CO.n0" "CO.t1" 5.978
+resist "CO.n0" "CO.t2" 6.079
+resist "CO.n2" "CO" 6.12
+resist "CO.n1" "CO.t0" 11.315
+killnode "a_946_40#"
+rnode "a_946_40.t0" 0 0 946 43 0
+rnode "a_946_40.t1" 0 0 966 43 0
+resist "a_946_40.t0" "a_946_40.t1" 12.666
+rnode "S.t2" 0 0.558117 968 85 0
+rnode "S.t0" 0 0.311539 944 85 0
+rnode "S.t1" 0 0.346585 944 43 0
+rnode "S.n0" 0 4.70685 940 69 0
+rnode "S.n1" 0 8.90071 960 69 0
+rnode "S" 0 25.5099 10 257 0
+rnode "S.n2" 0 35.7402 960 260 0
+rnode "S" 0 5.99614 1172 257 0
+resist "S.n1" "S.n0" 0.27
+resist "S" "S.n2" 1.201
+resist "S.n2" "S.n1" 3.078
+resist "S.n2" "S" 5.383
+resist "S.n0" "S.t0" 5.978
+resist "S.n0" "S.t1" 6.079
+resist "S.n1" "S.t2" 11.315
+killnode "a_426_40#"
+rnode "a_426_40.t0" 0 0 446 43 0
+rnode "a_426_40.t1" 0 0 426 43 0
+resist "a_426_40.t0" "a_426_40.t1" 12.666
+rnode "NAB.t2" 0 0.658423 34 43 0
+rnode "NAB.t1" 0 0.591845 34 85 0
+rnode "NAB.n0" 0 13.4118 50 69 0
+rnode "NAB.n1" 0 15.438 50 190 0
+rnode "NAB.t6" 0 1.8041 187 43 0
+rnode "NAB.t4" 0 0.732764 187 85 0
+rnode "NAB.n2" 0 32.0696 192 190 0
+rnode "NAB.t7" 0 1.86378 295 43 0
+rnode "NAB.t5" 0 0.732764 295 85 0
+rnode "NAB.n3" 0 128.368 288 190 0
+rnode "NAB.t3" 0 9.32659 1075 43 0
+rnode "NAB.t8" 0 0.732764 1075 85 0
+rnode "NAB" 0 2.99767 10 187 0
+rnode "NAB.t0" 0 1.06028 58 85 0
+rnode "NAB.n4" 0 8.94181 30 69 0
+resist "NAB.n4" "NAB.t1" 5.978
+resist "NAB.t6" "NAB.t4" 105
+resist "NAB.n2" "NAB.t6" 37.655
+resist "NAB.t7" "NAB.t5" 105
+resist "NAB.n3" "NAB.t7" 37.698
+resist "NAB.t3" "NAB.t8" 105
+resist "NAB.n3" "NAB.t3" 42.118
+resist "NAB.n2" "NAB.n3" 0.544
+resist "NAB.n1" "NAB.n2" 0.804
+resist "NAB" "NAB.n1" 0.226
+resist "NAB.n1" "NAB.n0" 2.133
+resist "NAB.n0" "NAB.t0" 11.315
+resist "NAB.n0" "NAB.n4" 0.27
+resist "NAB.n4" "NAB.t2" 6.079
+killnode "a_556_40#"
+rnode "a_556_40.t0" 0 0 576 43 0
+rnode "a_556_40.t1" 0 0 556 43 0
+resist "a_556_40.t0" "a_556_40.t1" 12.666
+killnode "a_816_40#"
+rnode "a_816_40.t0" 0 0 816 43 0
+rnode "a_816_40.t1" 0 0 836 43 0
+resist "a_816_40.t0" "a_816_40.t1" 12.666
+rnode "NPCI.t2" 0 0.673504 554 43 0
+rnode "NPCI.t1" 0 0.605401 554 85 0
+rnode "NPCI.n0" 0 15.7632 570 69 0
+rnode "NPCI.n1" 0 44.4107 570 230 0
+rnode "NPCI.t4" 0 2.16178 707 43 0
+rnode "NPCI.t7" 0 0.749547 707 85 0
+rnode "NPCI.n2" 0 38.3138 712 230 0
+rnode "NPCI.t3" 0 2.16178 837 43 0
+rnode "NPCI.t6" 0 0.749547 837 85 0
+rnode "NPCI.n3" 0 88.3212 842 230 0
+rnode "NPCI.t8" 0 3.85776 1097 43 0
+rnode "NPCI.t5" 0 0.749547 1097 85 0
+rnode "NPCI" 0 29.6412 10 227 0
+rnode "NPCI.t0" 0 1.08457 578 85 0
+rnode "NPCI.n4" 0 9.14661 550 69 0
+resist "NPCI.n4" "NPCI.t1" 5.978
+resist "NPCI.t4" "NPCI.t7" 105
+resist "NPCI.n2" "NPCI.t4" 38.195
+resist "NPCI.t3" "NPCI.t6" 105
+resist "NPCI.n3" "NPCI.t3" 38.195
+resist "NPCI.t8" "NPCI.t5" 105
+resist "NPCI.n3" "NPCI.t8" 39.668
+resist "NPCI.n2" "NPCI.n3" 0.736
+resist "NPCI.n1" "NPCI.n2" 0.804
+resist "NPCI" "NPCI.n1" 3.173
+resist "NPCI.n1" "NPCI.n0" 2.673
+resist "NPCI.n0" "NPCI.t0" 11.315
+resist "NPCI.n0" "NPCI.n4" 0.27
+resist "NPCI.n4" "NPCI.t2" 6.079
+rnode "GND.t2" 0 0 1098 43 0
+rnode "GND.t7" 0 0 968 43 0
+rnode "GND.n0" 0 0 980 5 0
+rnode "GND.t6" 0 0 838 43 0
+rnode "GND.n1" 0 0 850 5 0
+rnode "GND.t5" 0 0 708 43 0
+rnode "GND.n2" 0 0 720 5 0
+rnode "GND.t0" 0 0 578 43 0
+rnode "GND.n3" 0 0 590 5 0
+rnode "GND.t1" 0 0 448 43 0
+rnode "GND.n4" 0 0 460 5 0
+rnode "GND.t4" 0 0 318 43 0
+rnode "GND.n5" 0 0 330 5 0
+rnode "GND.t8" 0 0 188 43 0
+rnode "GND.n6" 0 0 200 5 0
+rnode "GND.t3" 0 0 58 43 0
+rnode "GND.n7" 0 0 70 5 0
+rnode "GND" 0 0 0 2 0
+rnode "GND" 0 0 8 8 0
+resist "GND" "GND" 0.108
+resist "GND" "GND.n7" 0.729
+resist "GND.n7" "GND.n6" 1.539
+resist "GND.n6" "GND.n5" 1.539
+resist "GND.n5" "GND.n4" 1.539
+resist "GND.n4" "GND.n3" 1.539
+resist "GND.n3" "GND.n2" 1.539
+resist "GND.n2" "GND.n1" 1.539
+resist "GND.n1" "GND.n0" 1.539
+resist "GND.n7" "GND.t3" 11.267
+resist "GND.n6" "GND.t8" 11.267
+resist "GND.n5" "GND.t4" 11.267
+resist "GND.n4" "GND.t1" 11.267
+resist "GND.n3" "GND.t0" 11.267
+resist "GND.n2" "GND.t5" 11.267
+resist "GND.n1" "GND.t6" 11.267
+resist "GND.n0" "GND.t7" 11.267
+resist "GND.n0" "GND.t2" 12.806
+killnode "a_296_40#"
+rnode "a_296_40.t0" 0 0 316 43 0
+rnode "a_296_40.t1" 0 0 296 43 0
+resist "a_296_40.t0" "a_296_40.t1" 12.666
+rnode "B.t3" 0 0.412362 317 85 0
+rnode "B.t0" 0 3.48519 317 43 0
+rnode "B.t1" 0 0.412362 57 85 0
+rnode "B.t2" 0 1.007 57 43 0
+rnode "B.n0" 0 82.3288 62 170 0
+rnode "B" 0 1.51824 10 167 0
+rnode "B" 0 0.224925 0 167 0
+rnode "B" 0 0.281156 8 170 0
+resist "B" "B" 0.011
+resist "B" "B" 0.045
+resist "B" "B.n0" 0.294
+resist "B.n0" "B.t2" 37.635
+resist "B.n0" "B.t0" 39.108
+resist "B.t0" "B.t3" 105
+resist "B.t2" "B.t1" 105
+rnode "VDD.t14" 0 0.410239 56 85 0
+rnode "VDD.t7" 0 0.410239 36 85 0
+rnode "VDD.n0" 0 2.78744 46 85 0
+rnode "VDD.t16" 0 0.410239 186 85 0
+rnode "VDD.t6" 0 0.410239 166 85 0
+rnode "VDD.n1" 0 2.78744 176 85 0
+rnode "VDD.t5" 0 0.410239 316 85 0
+rnode "VDD.t2" 0 0.410239 296 85 0
+rnode "VDD.n2" 0 2.78744 306 85 0
+rnode "VDD.t11" 0 0.410239 446 85 0
+rnode "VDD.t8" 0 0.410239 426 85 0
+rnode "VDD.n3" 0 2.78744 436 85 0
+rnode "VDD.t0" 0 0.410239 576 85 0
+rnode "VDD.t9" 0 0.410239 556 85 0
+rnode "VDD.n4" 0 2.78744 566 85 0
+rnode "VDD.t3" 0 0.410239 706 85 0
+rnode "VDD.t10" 0 0.410239 686 85 0
+rnode "VDD.n5" 0 2.78744 696 85 0
+rnode "VDD.t4" 0 0.410239 836 85 0
+rnode "VDD.t1" 0 0.410239 816 85 0
+rnode "VDD.n6" 0 2.78744 826 85 0
+rnode "VDD.t15" 0 0.410239 966 85 0
+rnode "VDD.t12" 0 0.410239 946 85 0
+rnode "VDD.n7" 0 2.78744 956 85 0
+rnode "VDD.t17" 0 0.410239 1096 85 0
+rnode "VDD.t13" 0 0.410239 1076 85 0
+rnode "VDD.n8" 0 10.931 1086 85 0
+rnode "VDD.n9" 0 30.478 1006 114 0
+rnode "VDD.n10" 0 20.4594 876 114 0
+rnode "VDD.n11" 0 20.4594 746 114 0
+rnode "VDD.n12" 0 20.4594 616 114 0
+rnode "VDD.n13" 0 20.4594 486 114 0
+rnode "VDD.n14" 0 20.4594 356 114 0
+rnode "VDD.n15" 0 20.4594 226 114 0
+rnode "VDD.n16" 0 17.8339 96 114 0
+rnode "VDD" 0 1.31276 10 114 0
+rnode "VDD" 0 4.70407 14 122 0
+resist "VDD" "VDD" 0.04
+resist "VDD" "VDD.n16" 0.83
+resist "VDD.n16" "VDD.n15" 1.316
+resist "VDD.n15" "VDD.n14" 1.316
+resist "VDD.n14" "VDD.n13" 1.316
+resist "VDD.n13" "VDD.n12" 1.316
+resist "VDD.n12" "VDD.n11" 1.316
+resist "VDD.n11" "VDD.n10" 1.316
+resist "VDD.n10" "VDD.n9" 1.316
+resist "VDD.n9" "VDD.n7" 1.619
+resist "VDD.n10" "VDD.n6" 1.619
+resist "VDD.n11" "VDD.n5" 1.619
+resist "VDD.n12" "VDD.n4" 1.619
+resist "VDD.n13" "VDD.n3" 1.619
+resist "VDD.n14" "VDD.n2" 1.619
+resist "VDD.n15" "VDD.n1" 1.619
+resist "VDD.n16" "VDD.n0" 1.619
+resist "VDD.n9" "VDD.n8" 2.935
+resist "VDD.n8" "VDD.t13" 6.333
+resist "VDD.n8" "VDD.t17" 6.333
+resist "VDD.n7" "VDD.t12" 6.333
+resist "VDD.n7" "VDD.t15" 6.333
+resist "VDD.n6" "VDD.t1" 6.333
+resist "VDD.n6" "VDD.t4" 6.333
+resist "VDD.n5" "VDD.t10" 6.333
+resist "VDD.n5" "VDD.t3" 6.333
+resist "VDD.n4" "VDD.t9" 6.333
+resist "VDD.n4" "VDD.t0" 6.333
+resist "VDD.n3" "VDD.t8" 6.333
+resist "VDD.n3" "VDD.t11" 6.333
+resist "VDD.n2" "VDD.t2" 6.333
+resist "VDD.n2" "VDD.t5" 6.333
+resist "VDD.n1" "VDD.t6" 6.333
+resist "VDD.n1" "VDD.t16" 6.333
+resist "VDD.n0" "VDD.t7" 6.333
+resist "VDD.n0" "VDD.t14" 6.333
+rnode "NCI_NPCI.t1" 0 0.640516 814 43 0
+rnode "NCI_NPCI.t0" 0 0.575749 814 85 0
+rnode "NCI_NPCI.n0" 0 15.9632 830 69 0
+rnode "NCI_NPCI.n1" 0 106.891 830 250 0
+rnode "NCI_NPCI.t4" 0 3.29062 967 43 0
+rnode "NCI_NPCI.t3" 0 0.712835 967 85 0
+rnode "NCI_NPCI" 0 40.826 10 247 0
+rnode "NCI_NPCI.t2" 0 1.03144 838 85 0
+rnode "NCI_NPCI.n2" 0 8.69862 810 69 0
+resist "NCI_NPCI.n2" "NCI_NPCI.t0" 5.978
+resist "NCI_NPCI.t4" "NCI_NPCI.t3" 105
+resist "NCI_NPCI.n1" "NCI_NPCI.t4" 39.269
+resist "NCI_NPCI" "NCI_NPCI.n1" 4.646
+resist "NCI_NPCI.n1" "NCI_NPCI.n0" 2.943
+resist "NCI_NPCI.n0" "NCI_NPCI.t2" 11.315
+resist "NCI_NPCI.n0" "NCI_NPCI.n2" 0.27
+resist "NCI_NPCI.n2" "NCI_NPCI.t1" 6.079
+rnode "CI.t0" 0 0.403085 815 85 0
+rnode "CI.t1" 0 2.28939 815 43 0
+rnode "CI.t2" 0 0.403085 577 85 0
+rnode "CI.t3" 0 1.02415 577 43 0
+rnode "CI.n0" 0 68.8203 582 180 0
+rnode "CI" 0 0.274831 0 177 0
+rnode "CI" 0 15.9951 10 177 0
+resist "CI" "CI" 0.056
+resist "CI" "CI.n0" 3.241
+resist "CI.n0" "CI.t3" 37.77
+resist "CI.n0" "CI.t1" 39.093
+resist "CI.t1" "CI.t0" 105
+resist "CI.t3" "CI.t2" 105
+killnode "a_686_40#"
+rnode "a_686_40.t0" 0 0 686 43 0
+rnode "a_686_40.t1" 0 0 706 43 0
+resist "a_686_40.t0" "a_686_40.t1" 12.666
+rnode "NP_NPCI.t1" 0 0.638366 684 43 0
+rnode "NP_NPCI.t2" 0 0.573816 684 85 0
+rnode "NP_NPCI.n0" 0 15.4252 700 69 0
+rnode "NP_NPCI.n1" 0 111.234 700 240 0
+rnode "NP_NPCI.t3" 0 4.22902 945 43 0
+rnode "NP_NPCI.t4" 0 0.710442 945 85 0
+rnode "NP_NPCI" 0 34.3918 10 237 0
+rnode "NP_NPCI.t0" 0 1.02798 708 85 0
+rnode "NP_NPCI.n2" 0 8.66942 680 69 0
+resist "NP_NPCI.n2" "NP_NPCI.t2" 5.978
+resist "NP_NPCI.t3" "NP_NPCI.t4" 105
+resist "NP_NPCI.n1" "NP_NPCI.t3" 39.721
+resist "NP_NPCI" "NP_NPCI.n1" 3.91
+resist "NP_NPCI.n1" "NP_NPCI.n0" 2.808
+resist "NP_NPCI.n0" "NP_NPCI.t0" 11.315
+resist "NP_NPCI.n0" "NP_NPCI.n2" 0.27
+resist "NP_NPCI.n2" "NP_NPCI.t1" 6.079
+rnode "P.t0" 0 0.665401 424 43 0
+rnode "P.t1" 0 0.598118 424 85 0
+rnode "P.n0" 0 15.0687 440 69 0
+rnode "P.n1" 0 35.091 440 220 0
+rnode "P.t4" 0 2.12145 555 43 0
+rnode "P.t6" 0 0.74053 555 85 0
+rnode "P.n2" 0 115.665 548 220 0
+rnode "P.t3" 0 3.6606 685 43 0
+rnode "P.t5" 0 0.74053 685 85 0
+rnode "P" 0 22.7208 10 217 0
+rnode "P.t2" 0 1.07152 448 85 0
+rnode "P.n3" 0 9.03658 420 69 0
+resist "P.n3" "P.t1" 5.978
+resist "P.t4" "P.t6" 105
+resist "P.n2" "P.t4" 38.103
+resist "P.t3" "P.t5" 105
+resist "P.n2" "P.t3" 38.839
+resist "P.n1" "P.n2" 0.612
+resist "P" "P.n1" 2.436
+resist "P.n1" "P.n0" 2.538
+resist "P.n0" "P.t2" 11.315
+resist "P.n0" "P.n3" 0.27
+resist "P.n3" "P.t0" 6.079
+killnode "a_166_40#"
+rnode "a_166_40.t0" 0 0 166 43 0
+rnode "a_166_40.t1" 0 0 186 43 0
+resist "a_166_40.t0" "a_166_40.t1" 12.666
+rnode "NA_NAB.t1" 0 0.651727 164 43 0
+rnode "NA_NAB.t0" 0 0.585826 164 85 0
+rnode "NA_NAB.n0" 0 13.7699 180 69 0
+rnode "NA_NAB.n1" 0 131.998 180 200 0
+rnode "NA_NAB.t3" 0 5.66236 425 43 0
+rnode "NA_NAB.t4" 0 0.725311 425 85 0
+rnode "NA_NAB" 0 9.39608 10 197 0
+rnode "NA_NAB.t2" 0 1.0495 188 85 0
+rnode "NA_NAB.n2" 0 8.85087 160 69 0
+resist "NA_NAB.n2" "NA_NAB.t0" 5.978
+resist "NA_NAB.t3" "NA_NAB.t4" 105
+resist "NA_NAB.n1" "NA_NAB.t3" 39.181
+resist "NA_NAB" "NA_NAB.n1" 0.963
+resist "NA_NAB.n1" "NA_NAB.n0" 2.268
+resist "NA_NAB.n0" "NA_NAB.t2" 11.315
+resist "NA_NAB.n0" "NA_NAB.n2" 0.27
+resist "NA_NAB.n2" "NA_NAB.t1" 6.079
+rnode "A.t3" 0 0.27894 165 85 0
+rnode "A.t0" 0 1.60337 165 43 0
+rnode "A.t1" 0 0.27894 35 85 0
+rnode "A.t2" 0 0.676347 35 43 0
+rnode "A.n0" 0 56.9697 28 160 0
+rnode "A" 0 0.190186 0 157 0
+rnode "A" 0 0.532522 10 157 0
+resist "A" "A" 0.056
+resist "A" "A.n0" 0.102
+resist "A.n0" "A.t2" 37.543
+resist "A.n0" "A.t0" 38.279
+resist "A.t0" "A.t3" 105
+resist "A.t2" "A.t1" 105
+fet nfet 1096 40 1097 41  12 16 "Gnd!" "NPCI.t8" 4 0 "a_1076_40.t0" 6 0 "GND.t2" 6 0
+fet nfet 966 40 967 41  12 16 "Gnd!" "NCI_NPCI.t4" 4 0 "a_946_40.t1" 6 0 "GND.t7" 6 0
+fet nfet 446 40 447 41  12 16 "Gnd!" "NB_NAB.t4" 4 0 "a_426_40.t0" 6 0 "GND.t1" 6 0
+fet pfet 1074 82 1075 83  12 16 "Vdd!" "NAB.t8" 4 0 "CO.t1" 6 0 "VDD.t13" 6 0
+fet pfet 424 82 425 83  12 16 "Vdd!" "NA_NAB.t4" 4 0 "P.t1" 6 0 "VDD.t8" 6 0
+fet nfet 294 40 295 41  12 16 "Gnd!" "NAB.t7" 4 0 "NB_NAB.t2" 6 0 "a_296_40.t1" 6 0
+fet pfet 944 82 945 83  12 16 "Vdd!" "NP_NPCI.t4" 4 0 "S.t0" 6 0 "VDD.t12" 6 0
+fet pfet 706 82 707 83  12 16 "Vdd!" "NPCI.t7" 4 0 "VDD.t3" 6 0 "NP_NPCI.t0" 6 0
+fet nfet 576 40 577 41  12 16 "Gnd!" "CI.t3" 4 0 "a_556_40.t0" 6 0 "GND.t0" 6 0
+fet pfet 554 82 555 83  12 16 "Vdd!" "P.t6" 4 0 "NPCI.t1" 6 0 "VDD.t9" 6 0
+fet pfet 836 82 837 83  12 16 "Vdd!" "NPCI.t6" 4 0 "VDD.t4" 6 0 "NCI_NPCI.t2" 6 0
+fet pfet 316 82 317 83  12 16 "Vdd!" "B.t3" 4 0 "VDD.t5" 6 0 "NB_NAB.t0" 6 0
+fet nfet 186 40 187 41  12 16 "Gnd!" "NAB.t6" 4 0 "a_166_40.t1" 6 0 "GND.t8" 6 0
+fet pfet 164 82 165 83  12 16 "Vdd!" "A.t3" 4 0 "NA_NAB.t0" 6 0 "VDD.t6" 6 0
+fet pfet 1096 82 1097 83  12 16 "Vdd!" "NPCI.t5" 4 0 "VDD.t17" 6 0 "CO.t0" 6 0
+fet pfet 684 82 685 83  12 16 "Vdd!" "P.t5" 4 0 "NP_NPCI.t2" 6 0 "VDD.t10" 6 0
+fet pfet 446 82 447 83  12 16 "Vdd!" "NB_NAB.t3" 4 0 "VDD.t11" 6 0 "P.t2" 6 0
+fet pfet 966 82 967 83  12 16 "Vdd!" "NCI_NPCI.t3" 4 0 "VDD.t15" 6 0 "S.t2" 6 0
+fet pfet 294 82 295 83  12 16 "Vdd!" "NAB.t5" 4 0 "NB_NAB.t1" 6 0 "VDD.t2" 6 0
+fet pfet 576 82 577 83  12 16 "Vdd!" "CI.t2" 4 0 "VDD.t0" 6 0 "NPCI.t0" 6 0
+fet pfet 186 82 187 83  12 16 "Vdd!" "NAB.t4" 4 0 "VDD.t16" 6 0 "NA_NAB.t2" 6 0
+fet nfet 34 40 35 41  12 16 "Gnd!" "A.t2" 4 0 "NAB.t2" 6 0 "a_36_40.t1" 6 0
+fet nfet 56 40 57 41  12 16 "Gnd!" "B.t2" 4 0 "a_36_40.t0" 6 0 "GND.t3" 6 0
+fet pfet 34 82 35 83  12 16 "Vdd!" "A.t1" 4 0 "NAB.t1" 6 0 "VDD.t7" 6 0
+fet nfet 814 40 815 41  12 16 "Gnd!" "CI.t1" 4 0 "NCI_NPCI.t1" 6 0 "a_816_40.t0" 6 0
+fet nfet 1074 40 1075 41  12 16 "Gnd!" "NAB.t3" 4 0 "CO.t2" 6 0 "a_1076_40.t1" 6 0
+fet nfet 944 40 945 41  12 16 "Gnd!" "NP_NPCI.t3" 4 0 "S.t1" 6 0 "a_946_40.t0" 6 0
+fet nfet 424 40 425 41  12 16 "Gnd!" "NA_NAB.t3" 4 0 "P.t0" 6 0 "a_426_40.t1" 6 0
+fet nfet 706 40 707 41  12 16 "Gnd!" "NPCI.t4" 4 0 "a_686_40.t1" 6 0 "GND.t5" 6 0
+fet pfet 56 82 57 83  12 16 "Vdd!" "B.t1" 4 0 "VDD.t14" 6 0 "NAB.t0" 6 0
+fet nfet 554 40 555 41  12 16 "Gnd!" "P.t4" 4 0 "NPCI.t2" 6 0 "a_556_40.t1" 6 0
+fet nfet 836 40 837 41  12 16 "Gnd!" "NPCI.t3" 4 0 "a_816_40.t1" 6 0 "GND.t6" 6 0
+fet nfet 316 40 317 41  12 16 "Gnd!" "B.t0" 4 0 "a_296_40.t0" 6 0 "GND.t4" 6 0
+fet pfet 814 82 815 83  12 16 "Vdd!" "CI.t0" 4 0 "NCI_NPCI.t0" 6 0 "VDD.t1" 6 0
+fet nfet 684 40 685 41  12 16 "Gnd!" "P.t3" 4 0 "NP_NPCI.t1" 6 0 "a_686_40.t0" 6 0
+fet nfet 164 40 165 41  12 16 "Gnd!" "A.t0" 4 0 "NA_NAB.t1" 6 0 "a_166_40.t0" 6 0

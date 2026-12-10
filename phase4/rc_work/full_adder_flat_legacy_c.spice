@@ -1,0 +1,181 @@
+* NGSPICE file created from full_adder_flat.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt full_adder_flat A B CI S CO VDD GND
+M1000 a_166_40# A NA_NAB Gnd nfet w=3u l=1u
++  ad=30p pd=26u as=21p ps=20u
+M1001 a_686_40# P NP_NPCI Gnd nfet w=3u l=1u
++  ad=30p pd=26u as=21p ps=20u
+M1002 VDD CI NCI_NPCI VDD pfet w=3u l=1u
++  ad=270p pd=234u as=54p ps=48u
+M1003 GND B a_296_40# Gnd nfet w=3u l=1u
++  ad=297p pd=252u as=30p ps=26u
+M1004 GND NPCI a_816_40# Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=30p ps=26u
+M1005 a_556_40# P NPCI Gnd nfet w=3u l=1u
++  ad=30p pd=26u as=21p ps=20u
+M1006 NAB B VDD VDD pfet w=3u l=1u
++  ad=54p pd=48u as=0p ps=0u
+M1007 GND NPCI a_686_40# Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1008 a_426_40# NA_NAB P Gnd nfet w=3u l=1u
++  ad=30p pd=26u as=21p ps=20u
+M1009 a_946_40# NP_NPCI S Gnd nfet w=3u l=1u
++  ad=30p pd=26u as=21p ps=20u
+M1010 a_1076_40# NAB CO Gnd nfet w=3u l=1u
++  ad=30p pd=26u as=21p ps=20u
+M1011 a_816_40# CI NCI_NPCI Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=21p ps=20u
+M1012 VDD A NAB VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1013 GND B a_36_40# Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=30p ps=26u
+M1014 a_36_40# A NAB Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=21p ps=20u
+M1015 NA_NAB NAB VDD VDD pfet w=3u l=1u
++  ad=54p pd=48u as=0p ps=0u
+M1016 NPCI CI VDD VDD pfet w=3u l=1u
++  ad=54p pd=48u as=0p ps=0u
+M1017 VDD NAB NB_NAB VDD pfet w=3u l=1u
++  ad=0p pd=0u as=54p ps=48u
+M1018 S NCI_NPCI VDD VDD pfet w=3u l=1u
++  ad=54p pd=48u as=0p ps=0u
+M1019 P NB_NAB VDD VDD pfet w=3u l=1u
++  ad=54p pd=48u as=0p ps=0u
+M1020 VDD P NP_NPCI VDD pfet w=3u l=1u
++  ad=0p pd=0u as=54p ps=48u
+M1021 CO NPCI VDD VDD pfet w=3u l=1u
++  ad=54p pd=48u as=0p ps=0u
+M1022 VDD A NA_NAB VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1023 GND NAB a_166_40# Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1024 NB_NAB B VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1025 NCI_NPCI NPCI VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1026 VDD P NPCI VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1027 GND CI a_556_40# Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1028 NP_NPCI NPCI VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1029 VDD NP_NPCI S VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1030 a_296_40# NAB NB_NAB Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=21p ps=20u
+M1031 VDD NA_NAB P VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1032 VDD NAB CO VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1033 GND NB_NAB a_426_40# Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1034 GND NCI_NPCI a_946_40# Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1035 GND NPCI a_1076_40# Gnd nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+C0 CO VDD 12.47fF
+C1 P CI 2.23fF
+C2 NA_NAB NB_NAB 30.99fF
+C3 NCI_NPCI VDD 18.76fF
+C4 B NP_NPCI 1.49fF
+C5 S NPCI 0.74fF
+C6 NAB P 2.23fF
+C7 P A 2.23fF
+C8 CO NB_NAB 0.74fF
+C9 CO NA_NAB 0.74fF
+C10 B VDD 12.58fF
+C11 GND NB_NAB 0.54fF
+C12 NCI_NPCI NB_NAB 1.49fF
+C13 NP_NPCI CI 1.49fF
+C14 GND NA_NAB 0.19fF
+C15 S P 0.74fF
+C16 NCI_NPCI NA_NAB 1.49fF
+C17 NAB NP_NPCI 1.49fF
+C18 A NP_NPCI 1.49fF
+C19 P NPCI 37.26fF
+C20 B NB_NAB 4.21fF
+C21 NCI_NPCI CO 0.74fF
+C22 VDD CI 11.44fF
+C23 B NA_NAB 1.49fF
+C24 NCI_NPCI GND 0.54fF
+C25 NAB VDD 29.06fF
+C26 A VDD 10.30fF
+C27 S NP_NPCI 5.52fF
+C28 CO B 0.74fF
+C29 NB_NAB CI 1.49fF
+C30 B GND 1.08fF
+C31 NP_NPCI NPCI 34.37fF
+C32 NCI_NPCI B 1.49fF
+C33 NA_NAB CI 1.49fF
+C34 S VDD 12.47fF
+C35 NAB NB_NAB 6.27fF
+C36 A NB_NAB 1.49fF
+C37 NAB NA_NAB 33.92fF
+C38 CO CI 0.74fF
+C39 NA_NAB A 6.27fF
+C40 NPCI VDD 31.34fF
+C41 P NP_NPCI 6.27fF
+C42 GND CI 0.73fF
+C43 NCI_NPCI CI 6.27fF
+C44 CO NAB 5.52fF
+C45 CO A 0.74fF
+C46 S NB_NAB 0.74fF
+C47 GND NAB 0.92fF
+C48 S NA_NAB 0.74fF
+C49 GND A 0.38fF
+C50 NCI_NPCI NAB 1.49fF
+C51 NCI_NPCI A 1.49fF
+C52 P VDD 22.76fF
+C53 NB_NAB NPCI 2.98fF
+C54 B CI 30.99fF
+C55 CO S 30.24fF
+C56 NA_NAB NPCI 2.98fF
+C57 B NAB 5.69fF
+C58 B A 30.99fF
+C59 NCI_NPCI S 33.84fF
+C60 CO NPCI 4.12fF
+C61 P NB_NAB 34.89fF
+C62 GND NPCI 1.62fF
+C63 NA_NAB P 7.01fF
+C64 NP_NPCI VDD 17.62fF
+C65 NCI_NPCI NPCI 4.87fF
+C66 B S 0.74fF
+C67 NAB CI 32.48fF
+C68 A CI 1.49fF
+C69 CO P 0.74fF
+C70 B NPCI 2.98fF
+C71 GND P 0.38fF
+C72 NAB A 7.76fF
+C73 NCI_NPCI P 1.49fF
+C74 NP_NPCI NB_NAB 1.49fF
+C75 NA_NAB NP_NPCI 1.49fF
+C76 S CI 0.74fF
+C77 NB_NAB VDD 18.76fF
+C78 S NAB 0.74fF
+C79 B P 2.23fF
+C80 CO NP_NPCI 0.74fF
+C81 S A 0.74fF
+C82 NPCI CI 5.80fF
+C83 NA_NAB VDD 17.62fF
+C84 GND NP_NPCI 0.19fF
+C85 NCI_NPCI NP_NPCI 30.99fF
+C86 NAB NPCI 2.98fF
+C87 A NPCI 2.98fF
+C88 NCI_NPCI Gnd 83.90fF
+C89 NP_NPCI Gnd 82.13fF
+C90 NPCI Gnd 105.73fF
+C91 P Gnd 90.07fF
+C92 NB_NAB Gnd 75.66fF
+C93 NA_NAB Gnd 73.90fF
+C94 NAB Gnd 92.82fF
+C95 GND Gnd 1.00fF
+C96 CO Gnd 0.62fF
+C97 S Gnd 0.62fF
+C98 CI Gnd 1.24fF
+C99 B Gnd 1.24fF
+C100 A Gnd 1.24fF
+C101 VDD Gnd 2.52fF
+.ends
+

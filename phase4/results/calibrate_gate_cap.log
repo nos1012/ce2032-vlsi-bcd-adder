@@ -1,0 +1,13 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * illustrative isolated nand2 a pin small-signal capacitance.
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+cin = 2.351100e-15,0.000000e+00
+Note: Simulation executed from .control section 

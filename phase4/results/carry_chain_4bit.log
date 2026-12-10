@@ -1,0 +1,67 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * four custom baseline full adders: a=0000, b=1111, all bits propagate carry.
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                          5
+ci                                           0
+xfa0.nab                                     5
+xfa0.na_nab                                  5
+xfa0.nb_nab                        1.29457e-08
+xfa0.p                                       5
+xfa0.npci                                    5
+xfa0.np_npci                       1.29457e-08
+xfa0.nci_npci                                5
+s0                                           5
+c1                                 1.29457e-08
+xfa1.nab                                     5
+xfa1.na_nab                                  5
+xfa1.nb_nab                        1.29457e-08
+xfa1.p                                       5
+xfa1.npci                                    5
+xfa1.np_npci                       1.29457e-08
+xfa1.nci_npci                                5
+s1                                           5
+c2                                 1.29457e-08
+xfa2.nab                                     5
+xfa2.na_nab                                  5
+xfa2.nb_nab                        1.29457e-08
+xfa2.p                                       5
+xfa2.npci                                    5
+xfa2.np_npci                       1.29457e-08
+xfa2.nci_npci                                5
+s2                                           5
+c3                                 1.29457e-08
+xfa3.nab                                     5
+xfa3.na_nab                                  5
+xfa3.nb_nab                        1.29457e-08
+xfa3.p                                       5
+xfa3.npci                                    5
+xfa3.np_npci                       1.29457e-08
+xfa3.nci_npci                                5
+s3                                           5
+co                                 1.29457e-08
+vci#branch                                   0
+vdd_src#branch                    -3.09437e-10
+
+ Reference value :  3.90640e-09 Reference value :  8.97140e-09 Reference value :  1.46675e-08 Reference value :  2.00225e-08 Reference value :  2.50075e-08 Reference value :  3.08025e-08 Reference value :  3.61175e-08 Reference value :  4.13625e-08 Reference value :  4.59375e-08 Reference value :  5.08625e-08 Reference value :  5.48175e-08 Reference value :  5.94675e-08 Reference value :  6.37875e-08 Reference value :  6.89075e-08 Reference value :  7.37225e-08 Reference value :  7.87625e-08
+No. of Data Rows : 16026
+carry_rise          =  2.849317e-09 targ=  1.289932e-08 trig=  1.005000e-08
+carry_fall          =  2.764117e-09 targ=  4.291412e-08 trig=  4.015000e-08
+sum_fall            =  3.236930e-09 targ=  1.328693e-08 trig=  1.005000e-08
+sum_rise            =  3.191835e-09 targ=  4.334183e-08 trig=  4.015000e-08
+co_high             =  5.000000e+00
+co_low              =  1.294576e-08
+sum_low             =  1.294573e-08
+sum_high            =  5.000000e+00
+Note: Simulation executed from .control section 

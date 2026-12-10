@@ -1,0 +1,20 @@
+* Independent LE reference: unit inverter Wn=1.5um, Wp=3um, L=1um.
+* Same illustrative LEVEL=1 models and 100ps input edges as the path tests.
+.model nfet NMOS (LEVEL=1 VTO=0.7 KP=120u LAMBDA=0.02)
+.model pfet PMOS (LEVEL=1 VTO=-0.7 KP=50u LAMBDA=0.02)
+VDD vdd 0 5
+VIN in 0 PULSE(0 5 10n 0.1n 0.1n 20n 40n)
+MP1 y10 in vdd vdd pfet W=3u L=1u
+MN1 y10 in 0 0 nfet W=1.5u L=1u
+MP2 y40 in vdd vdd pfet W=3u L=1u
+MN2 y40 in 0 0 nfet W=1.5u L=1u
+C10 y10 0 10f
+C40 y40 0 40f
+.control
+tran 0.002n 60n
+meas tran fall10 trig v(in) val=2.5 rise=1 targ v(y10) val=2.5 fall=1
+meas tran fall40 trig v(in) val=2.5 rise=1 targ v(y40) val=2.5 fall=1
+meas tran rise10 trig v(in) val=2.5 fall=1 targ v(y10) val=2.5 rise=1
+meas tran rise40 trig v(in) val=2.5 fall=1 targ v(y40) val=2.5 rise=1
+.endc
+.end

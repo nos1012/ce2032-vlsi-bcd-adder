@@ -1,0 +1,172 @@
+timestamp 1796111128
+version 8.3
+tech scmos
+style lambda=0.5
+scale 1000 1000 50
+resistclasses 3800 3800 5000 81 81 34 1980000
+port "GND" 7 0 2 8 8 m1
+port "CO" 5 1172 267 1180 273 m3
+port "S" 4 1172 257 1180 263 m3
+port "CI" 3 0 177 8 183 m3
+port "B" 2 0 167 8 173 m3
+port "A" 1 0 157 8 163 m3
+port "VDD" 6 10 114 18 122 m1
+node "a_1076_40#" 13 0 1076 40 ndiff 120 52 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_946_40#" 13 0 946 40 ndiff 120 52 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_816_40#" 13 0 816 40 ndiff 120 52 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_686_40#" 13 0 686 40 ndiff 120 52 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_556_40#" 13 0 556 40 ndiff 120 52 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_426_40#" 13 0 426 40 ndiff 120 52 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_296_40#" 13 0 296 40 ndiff 120 52 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_166_40#" 13 0 166 40 ndiff 120 52 0 0 0 0 0 0 0 0 0 0 0 0
+node "GND" 345 146.984 0 2 m1 1188 504 576 288 0 0 10680 3272 0 0 0 0 0 0
+node "a_36_40#" 13 0 36 40 ndiff 120 52 0 0 0 0 0 0 0 0 0 0 0 0
+node "CO" 52 71.778 1172 267 m3 84 40 216 96 0 0 800 240 1242 426 7080 2372 0 0
+equiv "CO" "CO"
+node "S" 52 70.866 1172 257 m3 84 40 216 96 0 0 800 240 1182 406 7080 2372 0 0
+equiv "S" "S"
+node "NCI_NPCI" 206 83.896 800 40 ndiff 84 40 216 96 144 136 978 302 2544 872 7080 2372 0 0
+node "NP_NPCI" 206 82.134 670 40 ndiff 84 40 216 96 144 136 1016 310 2424 832 7080 2372 0 0
+node "NPCI" 534 105.732 540 40 ndiff 84 40 216 96 432 408 1334 426 4908 1684 7080 2372 0 0
+node "CI" 323 74.558 0 177 m3 0 0 0 0 288 272 394 132 2004 692 7080 2372 0 0
+equiv "CI" "CI"
+node "P" 369 90.066 410 40 ndiff 84 40 216 96 288 272 1232 380 3426 1178 7080 2372 0 0
+node "NB_NAB" 205 75.664 280 40 ndiff 84 40 216 96 144 136 978 302 2064 712 7080 2372 0 0
+node "NA_NAB" 205 73.902 150 40 ndiff 84 40 216 96 144 136 1016 310 1944 672 7080 2372 0 0
+node "NAB" 532 92.824 20 40 ndiff 84 40 216 96 432 408 1410 442 3948 1364 7080 2372 0 0
+node "B" 323 72.672 0 167 m3 0 0 0 0 288 272 356 124 1884 652 7080 2372 0 0
+equiv "B" "B"
+node "A" 323 70.972 0 157 m3 0 0 0 0 288 272 432 140 1764 612 7080 2372 0 0
+equiv "A" "A"
+node "VDD" 71460 2300.54 10 114 m1 576 288 1080 468 0 0 14264 3834 0 0 0 0 48024 2700
+cap "B" "NCI_NPCI" 1.488
+cap "NB_NAB" "NA_NAB" 30.988
+cap "B" "CI" 30.988
+cap "GND" "P" 0.381857
+cap "A" "NA_NAB" 6.268
+cap "P" "NCI_NPCI" 1.488
+cap "NP_NPCI" "NA_NAB" 1.488
+cap "NPCI" "S" 0.744
+cap "NA_NAB" "NAB" 33.925
+cap "P" "CI" 2.232
+cap "NPCI" "NB_NAB" 2.976
+cap "S" "NB_NAB" 0.744
+cap "VDD" "NA_NAB" 17.616
+cap "NPCI" "A" 2.976
+cap "GND" "NCI_NPCI" 0.540686
+cap "A" "S" 0.744
+cap "CO" "NA_NAB" 0.744
+cap "A" "NB_NAB" 1.488
+cap "GND" "CI" 0.731614
+cap "NPCI" "NP_NPCI" 34.365
+cap "NPCI" "NAB" 2.976
+cap "NP_NPCI" "S" 5.524
+cap "S" "NAB" 0.744
+cap "NP_NPCI" "NB_NAB" 1.488
+cap "B" "NA_NAB" 1.488
+cap "NB_NAB" "NAB" 6.268
+cap "CI" "NCI_NPCI" 6.268
+cap "VDD" "NPCI" 31.344
+cap "VDD" "S" 12.468
+cap "NP_NPCI" "A" 1.488
+cap "VDD" "NB_NAB" 18.76
+cap "A" "NAB" 7.756
+cap "NPCI" "CO" 4.121
+cap "S" "CO" 30.244
+cap "NB_NAB" "CO" 0.744
+cap "P" "NA_NAB" 7.012
+cap "VDD" "A" 10.296
+cap "NP_NPCI" "NAB" 1.488
+cap "B" "NPCI" 2.976
+cap "B" "S" 0.744
+cap "A" "CO" 0.744
+cap "VDD" "NP_NPCI" 17.616
+cap "B" "NB_NAB" 4.205
+cap "VDD" "NAB" 29.056
+cap "GND" "NA_NAB" 0.190929
+cap "NP_NPCI" "CO" 0.744
+cap "B" "A" 30.988
+cap "CO" "NAB" 5.524
+cap "NPCI" "P" 37.256
+cap "S" "P" 0.744
+cap "VDD" "CO" 12.468
+cap "B" "NP_NPCI" 1.488
+cap "NCI_NPCI" "NA_NAB" 1.488
+cap "NB_NAB" "P" 34.889
+cap "B" "NAB" 5.693
+cap "CI" "NA_NAB" 1.488
+cap "A" "P" 2.232
+cap "NPCI" "GND" 1.62206
+cap "B" "VDD" 12.584
+cap "NB_NAB" "GND" 0.540686
+cap "B" "CO" 0.744
+cap "NP_NPCI" "P" 6.268
+cap "P" "NAB" 2.232
+cap "NPCI" "NCI_NPCI" 4.865
+cap "A" "GND" 0.381857
+cap "S" "NCI_NPCI" 33.841
+cap "NPCI" "CI" 5.803
+cap "VDD" "P" 22.764
+cap "NB_NAB" "NCI_NPCI" 1.488
+cap "S" "CI" 0.744
+cap "NB_NAB" "CI" 1.488
+cap "NP_NPCI" "GND" 0.190929
+cap "CO" "P" 0.744
+cap "A" "NCI_NPCI" 1.488
+cap "GND" "NAB" 0.922543
+cap "A" "CI" 1.488
+cap "NP_NPCI" "NCI_NPCI" 30.988
+cap "B" "P" 2.232
+cap "NCI_NPCI" "NAB" 1.488
+cap "NP_NPCI" "CI" 1.488
+cap "CI" "NAB" 32.476
+cap "VDD" "NCI_NPCI" 18.76
+cap "VDD" "CI" 11.44
+cap "B" "GND" 1.08137
+cap "CO" "NCI_NPCI" 0.744
+cap "CO" "CI" 0.744
+cap "NPCI" "NA_NAB" 2.976
+cap "S" "NA_NAB" 0.744
+fet nfet 1096 40 1097 41 12 16 "Gnd!" "NPCI" 4 0 "a_1076_40#" 6 0 "GND" 6 0
+fet nfet 1074 40 1075 41 12 16 "Gnd!" "NAB" 4 0 "CO" 6 0 "a_1076_40#" 6 0
+fet nfet 966 40 967 41 12 16 "Gnd!" "NCI_NPCI" 4 0 "a_946_40#" 6 0 "GND" 6 0
+fet nfet 944 40 945 41 12 16 "Gnd!" "NP_NPCI" 4 0 "S" 6 0 "a_946_40#" 6 0
+fet nfet 836 40 837 41 12 16 "Gnd!" "NPCI" 4 0 "a_816_40#" 6 0 "GND" 6 0
+fet nfet 814 40 815 41 12 16 "Gnd!" "CI" 4 0 "NCI_NPCI" 6 0 "a_816_40#" 6 0
+fet nfet 706 40 707 41 12 16 "Gnd!" "NPCI" 4 0 "a_686_40#" 6 0 "GND" 6 0
+fet nfet 684 40 685 41 12 16 "Gnd!" "P" 4 0 "NP_NPCI" 6 0 "a_686_40#" 6 0
+fet nfet 576 40 577 41 12 16 "Gnd!" "CI" 4 0 "a_556_40#" 6 0 "GND" 6 0
+fet nfet 554 40 555 41 12 16 "Gnd!" "P" 4 0 "NPCI" 6 0 "a_556_40#" 6 0
+fet nfet 446 40 447 41 12 16 "Gnd!" "NB_NAB" 4 0 "a_426_40#" 6 0 "GND" 6 0
+fet nfet 424 40 425 41 12 16 "Gnd!" "NA_NAB" 4 0 "P" 6 0 "a_426_40#" 6 0
+fet nfet 316 40 317 41 12 16 "Gnd!" "B" 4 0 "a_296_40#" 6 0 "GND" 6 0
+fet nfet 294 40 295 41 12 16 "Gnd!" "NAB" 4 0 "NB_NAB" 6 0 "a_296_40#" 6 0
+fet nfet 186 40 187 41 12 16 "Gnd!" "NAB" 4 0 "a_166_40#" 6 0 "GND" 6 0
+fet nfet 164 40 165 41 12 16 "Gnd!" "A" 4 0 "NA_NAB" 6 0 "a_166_40#" 6 0
+fet nfet 56 40 57 41 12 16 "Gnd!" "B" 4 0 "a_36_40#" 6 0 "GND" 6 0
+fet nfet 34 40 35 41 12 16 "Gnd!" "A" 4 0 "NAB" 6 0 "a_36_40#" 6 0
+fet pfet 1096 82 1097 83 12 16 "VDD" "NPCI" 4 0 "VDD" 6 0 "CO" 6 0
+fet pfet 1074 82 1075 83 12 16 "VDD" "NAB" 4 0 "CO" 6 0 "VDD" 6 0
+fet pfet 966 82 967 83 12 16 "VDD" "NCI_NPCI" 4 0 "VDD" 6 0 "S" 6 0
+fet pfet 944 82 945 83 12 16 "VDD" "NP_NPCI" 4 0 "S" 6 0 "VDD" 6 0
+fet pfet 836 82 837 83 12 16 "VDD" "NPCI" 4 0 "VDD" 6 0 "NCI_NPCI" 6 0
+fet pfet 814 82 815 83 12 16 "VDD" "CI" 4 0 "NCI_NPCI" 6 0 "VDD" 6 0
+fet pfet 706 82 707 83 12 16 "VDD" "NPCI" 4 0 "VDD" 6 0 "NP_NPCI" 6 0
+fet pfet 684 82 685 83 12 16 "VDD" "P" 4 0 "NP_NPCI" 6 0 "VDD" 6 0
+fet pfet 576 82 577 83 12 16 "VDD" "CI" 4 0 "VDD" 6 0 "NPCI" 6 0
+fet pfet 554 82 555 83 12 16 "VDD" "P" 4 0 "NPCI" 6 0 "VDD" 6 0
+fet pfet 446 82 447 83 12 16 "VDD" "NB_NAB" 4 0 "VDD" 6 0 "P" 6 0
+fet pfet 424 82 425 83 12 16 "VDD" "NA_NAB" 4 0 "P" 6 0 "VDD" 6 0
+fet pfet 316 82 317 83 12 16 "VDD" "B" 4 0 "VDD" 6 0 "NB_NAB" 6 0
+fet pfet 294 82 295 83 12 16 "VDD" "NAB" 4 0 "NB_NAB" 6 0 "VDD" 6 0
+fet pfet 186 82 187 83 12 16 "VDD" "NAB" 4 0 "VDD" 6 0 "NA_NAB" 6 0
+fet pfet 164 82 165 83 12 16 "VDD" "A" 4 0 "NA_NAB" 6 0 "VDD" 6 0
+fet pfet 56 82 57 83 12 16 "VDD" "B" 4 0 "VDD" 6 0 "NAB" 6 0
+fet pfet 34 82 35 83 12 16 "VDD" "A" 4 0 "NAB" 6 0 "VDD" 6 0
+subcap "GND" -145.984
+subcap "CI" -73.314
+subcap "B" -71.428
+subcap "A" -69.728
+subcap "VDD" -2298.02
+subcap "CO" -71.158
+subcap "S" -70.246

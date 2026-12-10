@@ -1,0 +1,18 @@
+* Illustrative isolated NAND2 A pin small-signal capacitance.
+* PEX internal stack node, Y, B and VDD held at AC ground; A=0, B=5 V.
+* This is a fixed-voltage intrinsic/PEX proxy, not full-path effective loading.
+.include "../phase2/full_adder_pex.spice"
+.model nfet NMOS (LEVEL=1 VTO=0.7 KP=120u LAMBDA=0.02)
+.model pfet PMOS (LEVEL=1 VTO=-0.7 KP=50u LAMBDA=0.02)
+VDD vdd 0 5
+VA a 0 DC 0 AC 1
+VB b 0 5
+VY y 0 5
+VST st 0 0
+XG a b y vdd 0 st nand2_euler
+.control
+ac lin 1 1Meg 1Meg
+let cin = -imag(i(VA))/(2*pi*frequency)
+print cin
+.endc
+.end
