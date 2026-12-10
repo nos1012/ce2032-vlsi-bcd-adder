@@ -10,8 +10,10 @@ module tb_top_bcd_adder;
     integer     ai;
     integer     bi;
     integer     ci;
+    integer     di;
     integer     expected;
     integer     errors;
+    logic [6:0] expected_seg;
 
     top_bcd_adder dut (
         .a        (a),
@@ -66,14 +68,29 @@ module tb_top_bcd_adder;
         end else
             $display("PASS Test Case 3: 9 + 9 + 1 = 19, seg = %b", seg);
 
-        // Test Case 4: decoder protection for invalid BCD input 12.
-        invalid_bcd = 4'd12;
-        #1;
-        if (invalid_seg !== 7'b1111111) begin
-            $display("FAIL Test Case 4: invalid BCD 12 was not blanked");
-            errors = errors + 1;
-        end else
-            $display("PASS Test Case 4: invalid BCD 12, seg = %b", invalid_seg);
+        // Check every decoder input, including all invalid BCD encodings.
+        for (di = 0; di <= 15; di = di + 1) begin
+            invalid_bcd = di;
+            case (di)
+                0: expected_seg = 7'b1000000;
+                1: expected_seg = 7'b1111001;
+                2: expected_seg = 7'b0100100;
+                3: expected_seg = 7'b0110000;
+                4: expected_seg = 7'b0011001;
+                5: expected_seg = 7'b0010010;
+                6: expected_seg = 7'b0000010;
+                7: expected_seg = 7'b1111000;
+                8: expected_seg = 7'b0000000;
+                9: expected_seg = 7'b0010000;
+                default: expected_seg = 7'b1111111;
+            endcase
+            #1;
+            if (invalid_seg !== expected_seg) begin
+                $display("FAIL 7-segment decoder input %0d: expected %b, got %b",
+                         di, expected_seg, invalid_seg);
+                errors = errors + 1;
+            end
+        end
 
         for (ai = 0; ai <= 9; ai = ai + 1)
             for (bi = 0; bi <= 9; bi = bi + 1)
@@ -92,7 +109,7 @@ module tb_top_bcd_adder;
                 end
 
         if (errors == 0)
-            $display("PASS: 4 directed cases and 200 valid BCD input combinations.");
+            $display("PASS: directed cases, all 16 decoder inputs, and 200 valid BCD combinations.");
         else
             $fatal(1, "%0d test(s) failed.", errors);
 
