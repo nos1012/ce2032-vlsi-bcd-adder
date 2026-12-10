@@ -122,16 +122,32 @@ This single script automatically runs all 4 physical verification stages:
 3. **Netgen LVS**: Graph-matching comparison between schematic and extracted physical layout.
 4. **Post-layout Ngspice Simulation**: Evaluates transient propagation delays with extracted layout parasitics.
 
+### Run all four phases on Ubuntu
+
+From the repository root, point `ORFS` to the installed OpenROAD-flow-scripts
+checkout with the `sky130hd` platform, then run:
+
+```bash
+ORFS=/path/to/OpenROAD-flow-scripts python3 run_project.py
+```
+
+The runner requires Icarus Verilog, Ngspice, Magic/SCMOS, Netgen LVS, Yosys,
+OpenROAD and the Python `klayout` package. See [Phase III](phase3/README.md)
+for the original tool versions. The runner creates fresh phase I–III results
+in `project_runs/run-*`, passes the newly extracted Phase II C-PEX baseline
+to Phase IV, and records the Phase IV output location in `phase4.log`.
+A failed tool or check stops the run with a nonzero exit status.
+
 ### 4. Phase IV: Logical Effort and Post-Layout Characterization
 
 See [Phase IV documentation](phase4/README.md) for the analytical derivations,
 DRC/LVS-clean sized full-adder layout, extracted transient simulations,
 four-bit carry-chain tests, and RC extraction diagnostics.
 
-The educational prototype is ready for the Phase III ASIC flow. The detailed
-RC extraction remains experimental; the actual top-level BCD critical path
-must be confirmed by Phase III post-route STA. Width-only carry sizing is a
-sensitivity experiment, not an optimized physical layout.
+The [Phase III post-route STA](phase3/reports/sta_setup.rpt) reports
+`cin` to `seg[2]` as the worst setup path under the documented I/O constraints.
+Phase IV characterizes the separate custom Full Adder layout. Detailed RC
+extraction and width-only carry sizing remain diagnostic experiments.
 
 ---
 

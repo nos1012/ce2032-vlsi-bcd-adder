@@ -1,0 +1,2 @@
+PASS: post-route netlist, 200/200 BCD vectors correct (sum, carry, 7-seg)
+sim/tb_gl_exhaustive.v:33: $finish called at 200000 (1ps)

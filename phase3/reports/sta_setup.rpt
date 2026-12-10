@@ -1,0 +1,131 @@
+Startpoint: cin (input port clocked by vclk)
+Endpoint: seg[2] (output port clocked by vclk)
+Path Group: vclk
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.000    0.000    0.000   clock vclk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            2.000    2.000 v input external delay
+     2    0.009    0.038    0.030    2.030 v cin (in)
+                   0.038    0.000    2.030 v _33_/C (sky130_fd_sc_hd__maj3_1)
+     2    0.009    0.097    0.388    2.418 v _33_/X (sky130_fd_sc_hd__maj3_1)
+                   0.097    0.000    2.419 v _36_/C (sky130_fd_sc_hd__maj3_1)
+     2    0.009    0.096    0.402    2.821 v _36_/X (sky130_fd_sc_hd__maj3_1)
+                   0.096    0.000    2.821 v _40_/C (sky130_fd_sc_hd__maj3_1)
+     2    0.008    0.094    0.400    3.221 v _40_/X (sky130_fd_sc_hd__maj3_1)
+                   0.094    0.000    3.222 v _44_/A (sky130_fd_sc_hd__xnor2_1)
+     3    0.008    0.226    0.250    3.472 ^ _44_/Y (sky130_fd_sc_hd__xnor2_1)
+                   0.226    0.000    3.472 ^ _46_/A2 (sky130_fd_sc_hd__a21oi_1)
+     3    0.012    0.113    0.161    3.633 v _46_/Y (sky130_fd_sc_hd__a21oi_1)
+                   0.113    0.000    3.633 v _49_/B (sky130_fd_sc_hd__xnor2_1)
+     8    0.060    1.280    1.008    4.641 ^ _49_/Y (sky130_fd_sc_hd__xnor2_1)
+                   1.280    0.001    4.642 ^ _50_/A (sky130_fd_sc_hd__clkinv_1)
+     2    0.006    0.219    0.248    4.890 v _50_/Y (sky130_fd_sc_hd__clkinv_1)
+                   0.219    0.000    4.890 v _64_/A2 (sky130_fd_sc_hd__o31ai_1)
+     1    0.035    1.100    0.971    5.861 ^ _64_/Y (sky130_fd_sc_hd__o31ai_1)
+                   1.100    0.001    5.862 ^ seg[2] (out)
+                                     5.862   data arrival time
+
+                   0.000   10.000   10.000   clock vclk (rise edge)
+                            0.000   10.000   clock network delay (ideal)
+                           -0.250    9.750   clock uncertainty
+                            0.000    9.750   clock reconvergence pessimism
+                           -2.000    7.750   output external delay
+                                     7.750   data required time
+---------------------------------------------------------------------------------
+                                     7.750   data required time
+                                    -5.862   data arrival time
+---------------------------------------------------------------------------------
+                                     1.888   slack (MET)
+
+
+Startpoint: cin (input port clocked by vclk)
+Endpoint: seg[3] (output port clocked by vclk)
+Path Group: vclk
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.000    0.000    0.000   clock vclk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            2.000    2.000 v input external delay
+     2    0.009    0.038    0.030    2.030 v cin (in)
+                   0.038    0.000    2.030 v _33_/C (sky130_fd_sc_hd__maj3_1)
+     2    0.009    0.097    0.388    2.418 v _33_/X (sky130_fd_sc_hd__maj3_1)
+                   0.097    0.000    2.419 v _36_/C (sky130_fd_sc_hd__maj3_1)
+     2    0.009    0.096    0.402    2.821 v _36_/X (sky130_fd_sc_hd__maj3_1)
+                   0.096    0.000    2.821 v _40_/C (sky130_fd_sc_hd__maj3_1)
+     2    0.008    0.094    0.400    3.221 v _40_/X (sky130_fd_sc_hd__maj3_1)
+                   0.094    0.000    3.222 v _44_/A (sky130_fd_sc_hd__xnor2_1)
+     3    0.008    0.226    0.250    3.472 ^ _44_/Y (sky130_fd_sc_hd__xnor2_1)
+                   0.226    0.000    3.472 ^ _46_/A2 (sky130_fd_sc_hd__a21oi_1)
+     3    0.012    0.113    0.161    3.633 v _46_/Y (sky130_fd_sc_hd__a21oi_1)
+                   0.113    0.000    3.633 v _49_/B (sky130_fd_sc_hd__xnor2_1)
+     8    0.060    1.280    1.008    4.641 ^ _49_/Y (sky130_fd_sc_hd__xnor2_1)
+                   1.280    0.001    4.642 ^ _61_/B (sky130_fd_sc_hd__xnor2_1)
+     2    0.006    0.216    0.231    4.873 ^ _61_/Y (sky130_fd_sc_hd__xnor2_1)
+                   0.216    0.000    4.873 ^ _62_/B (sky130_fd_sc_hd__nor2_1)
+     1    0.003    0.064    0.069    4.941 v _62_/Y (sky130_fd_sc_hd__nor2_1)
+                   0.064    0.000    4.942 v _66_/A2 (sky130_fd_sc_hd__o31ai_1)
+     1    0.035    1.094    0.907    5.849 ^ _66_/Y (sky130_fd_sc_hd__o31ai_1)
+                   1.094    0.001    5.849 ^ seg[3] (out)
+                                     5.849   data arrival time
+
+                   0.000   10.000   10.000   clock vclk (rise edge)
+                            0.000   10.000   clock network delay (ideal)
+                           -0.250    9.750   clock uncertainty
+                            0.000    9.750   clock reconvergence pessimism
+                           -2.000    7.750   output external delay
+                                     7.750   data required time
+---------------------------------------------------------------------------------
+                                     7.750   data required time
+                                    -5.849   data arrival time
+---------------------------------------------------------------------------------
+                                     1.901   slack (MET)
+
+
+Startpoint: cin (input port clocked by vclk)
+Endpoint: seg[1] (output port clocked by vclk)
+Path Group: vclk
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.000    0.000    0.000   clock vclk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            2.000    2.000 v input external delay
+     2    0.009    0.038    0.030    2.030 v cin (in)
+                   0.038    0.000    2.030 v _33_/C (sky130_fd_sc_hd__maj3_1)
+     2    0.009    0.097    0.388    2.418 v _33_/X (sky130_fd_sc_hd__maj3_1)
+                   0.097    0.000    2.419 v _36_/C (sky130_fd_sc_hd__maj3_1)
+     2    0.009    0.096    0.402    2.821 v _36_/X (sky130_fd_sc_hd__maj3_1)
+                   0.096    0.000    2.821 v _40_/C (sky130_fd_sc_hd__maj3_1)
+     2    0.008    0.094    0.400    3.221 v _40_/X (sky130_fd_sc_hd__maj3_1)
+                   0.094    0.000    3.222 v _44_/A (sky130_fd_sc_hd__xnor2_1)
+     3    0.008    0.226    0.250    3.472 ^ _44_/Y (sky130_fd_sc_hd__xnor2_1)
+                   0.226    0.000    3.472 ^ _46_/A2 (sky130_fd_sc_hd__a21oi_1)
+     3    0.012    0.113    0.161    3.633 v _46_/Y (sky130_fd_sc_hd__a21oi_1)
+                   0.113    0.000    3.633 v _49_/B (sky130_fd_sc_hd__xnor2_1)
+     8    0.060    1.280    1.008    4.641 ^ _49_/Y (sky130_fd_sc_hd__xnor2_1)
+                   1.280    0.001    4.642 ^ _61_/B (sky130_fd_sc_hd__xnor2_1)
+     2    0.005    0.191    0.186    4.829 v _61_/Y (sky130_fd_sc_hd__xnor2_1)
+                   0.191    0.000    4.829 v _63_/A2 (sky130_fd_sc_hd__o21ai_0)
+     1    0.036    1.045    0.869    5.697 ^ _63_/Y (sky130_fd_sc_hd__o21ai_0)
+                   1.045    0.001    5.698 ^ seg[1] (out)
+                                     5.698   data arrival time
+
+                   0.000   10.000   10.000   clock vclk (rise edge)
+                            0.000   10.000   clock network delay (ideal)
+                           -0.250    9.750   clock uncertainty
+                            0.000    9.750   clock reconvergence pessimism
+                           -2.000    7.750   output external delay
+                                     7.750   data required time
+---------------------------------------------------------------------------------
+                                     7.750   data required time
+                                    -5.698   data arrival time
+---------------------------------------------------------------------------------
+                                     2.052   slack (MET)
+
+

@@ -1,0 +1,22 @@
+{
+  "DESIGN_NAME": "top_bcd_adder",
+  "VERILOG_FILES": [
+    "dir::../phase1/adder_4bit.sv",
+    "dir::../phase1/correction_logic.sv",
+    "dir::../phase1/decoder_7seg.sv",
+    "dir::../phase1/top_bcd_adder.sv"
+  ],
+  "CLOCK_PORT": null,
+  "CLOCK_PERIOD": 10,
+  "RUN_CTS": false,
+  "PNR_SDC_FILE": "dir::constraints/top_bcd_adder.sdc",
+  "SIGNOFF_SDC_FILE": "dir::constraints/top_bcd_adder.sdc",
+  "FP_CORE_UTIL": 40,
+  "FP_ASPECT_RATIO": 1,
+  "PL_TARGET_DENSITY_PCT": 55,
+  "FP_PDN_CORE_RING": true,
+  "FP_PDN_VWIDTH": 1.6,
+  "FP_PDN_HWIDTH": 1.6,
+  "FP_PDN_VPITCH": 14,
+  "FP_PDN_VOFFSET": 4
+}

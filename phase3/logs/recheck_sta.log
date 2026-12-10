@@ -1,0 +1,115 @@
+OpenROAD f12e2f474102bfb875eeee57fb610d7d7de17770 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0222] Reading LEF file: /home/claude/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef
+[INFO ODB-0223]     Created 13 technology layers
+[INFO ODB-0224]     Created 25 technology vias
+[INFO ODB-0226] Finished LEF file:  /home/claude/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef
+[INFO ODB-0222] Reading LEF file: /home/claude/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef
+[INFO ODB-0225]     Created 441 library cells
+[INFO ODB-0226] Finished LEF file:  /home/claude/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef
+[WARNING ORD-1011] LEF master sky130_fd_sc_hd__fill_8 has no liberty cell.
+[WARNING ORD-1011] LEF master sky130_fd_sc_hd__fill_1 has no liberty cell.
+[WARNING ORD-1011] LEF master sky130_fd_sc_hd__fill_4 has no liberty cell.
+[WARNING ORD-1011] LEF master sky130_fd_sc_hd__fill_2 has no liberty cell.
+[WARNING ORD-1011] LEF master sky130_fd_sc_hd__tapvpwrvgnd_1 has no liberty cell.
+=== SETUP (max) worst path ===
+Startpoint: cin (input port clocked by vclk)
+Endpoint: seg[2] (output port clocked by vclk)
+Path Group: vclk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock vclk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     2.000    2.000 v input external delay
+   0.009    0.038    0.030    2.030 v cin (in)
+   0.009    0.097    0.388    2.418 v _33_/X (sky130_fd_sc_hd__maj3_1)
+   0.009    0.096    0.403    2.821 v _36_/X (sky130_fd_sc_hd__maj3_1)
+   0.008    0.094    0.400    3.221 v _40_/X (sky130_fd_sc_hd__maj3_1)
+   0.008    0.226    0.251    3.472 ^ _44_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.012    0.113    0.161    3.633 v _46_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.053    1.280    1.008    4.641 ^ _49_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.006    0.219    0.249    4.890 v _50_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.033    1.100    0.971    5.861 ^ _64_/Y (sky130_fd_sc_hd__o31ai_1)
+            1.100    0.001    5.862 ^ seg[2] (out)
+                              5.862   data arrival time
+
+            0.000   10.000   10.000   clock vclk (rise edge)
+                     0.000   10.000   clock network delay (ideal)
+                    -0.250    9.750   clock uncertainty
+                     0.000    9.750   clock reconvergence pessimism
+                    -2.000    7.750   output external delay
+                              7.750   data required time
+---------------------------------------------------------------------------
+                              7.750   data required time
+                             -5.862   data arrival time
+---------------------------------------------------------------------------
+                              1.888   slack (MET)
+
+
+=== HOLD (min) worst path ===
+Startpoint: cin (input port clocked by vclk)
+Endpoint: bcd_sum[0] (output port clocked by vclk)
+Path Group: vclk
+Path Type: min
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock vclk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     0.500    0.500 ^ input external delay
+   0.010    0.057    0.039    0.539 ^ cin (in)
+   0.053    0.430    0.375    0.914 v _32_/Y (sky130_fd_sc_hd__xnor2_1)
+            0.430    0.002    0.916 v bcd_sum[0] (out)
+                              0.916   data arrival time
+
+            0.000    0.000    0.000   clock vclk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     0.250    0.250   clock uncertainty
+                     0.000    0.250   clock reconvergence pessimism
+                     0.000    0.250   output external delay
+                              0.250   data required time
+---------------------------------------------------------------------------
+                              0.250   data required time
+                             -0.916   data arrival time
+---------------------------------------------------------------------------
+                              0.666   slack (MET)
+
+
+=== SUMMARY ===
+worst slack 1.89
+worst slack 0.67
+wns 0.00
+tns 0.00
+=== DESIGN-RULE VIOLATORS (empty = none) ===
+=== DESIGN-RULE MARGINS ===
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_32_/Y                                  1.49    1.29    0.20 (MET)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+_64_/Y                                  0.05    0.03    0.01 (MET)
+
+SWEEP io=20% period=10.00 ns  setup=  1.888  hold=  0.666
+SWEEP io=20% period= 8.00 ns  setup=  0.688  hold=  0.566
+SWEEP io=20% period= 7.00 ns  setup=  0.088  hold=  0.516
+SWEEP io=20% period= 6.00 ns  setup= -0.512  hold=  0.466
+SWEEP io=20% period= 5.00 ns  setup= -1.112  hold=  0.416
+SWEEP io=20% period= 4.50 ns  setup= -1.412  hold=  0.391
+SWEEP io=20% period= 4.00 ns  setup= -1.712  hold=  0.366
+SWEEP io=20% period= 3.50 ns  setup= -2.012  hold=  0.341
+SWEEP io= 0% period=10.00 ns  setup=  5.888  hold=  0.666
+SWEEP io= 0% period= 8.00 ns  setup=  3.888  hold=  0.566
+SWEEP io= 0% period= 7.00 ns  setup=  2.888  hold=  0.516
+SWEEP io= 0% period= 6.00 ns  setup=  1.888  hold=  0.466
+SWEEP io= 0% period= 5.00 ns  setup=  0.888  hold=  0.416
+SWEEP io= 0% period= 4.50 ns  setup=  0.388  hold=  0.391
+SWEEP io= 0% period= 4.00 ns  setup= -0.112  hold=  0.366
+SWEEP io= 0% period= 3.50 ns  setup= -0.612  hold=  0.341

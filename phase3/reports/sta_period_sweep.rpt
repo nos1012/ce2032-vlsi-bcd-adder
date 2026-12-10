@@ -1,0 +1,16 @@
+SWEEP io=20% period=10.00 ns  setup=  1.888  hold=  0.666
+SWEEP io=20% period= 8.00 ns  setup=  0.688  hold=  0.566
+SWEEP io=20% period= 7.00 ns  setup=  0.088  hold=  0.516
+SWEEP io=20% period= 6.00 ns  setup= -0.512  hold=  0.466
+SWEEP io=20% period= 5.00 ns  setup= -1.112  hold=  0.416
+SWEEP io=20% period= 4.50 ns  setup= -1.412  hold=  0.391
+SWEEP io=20% period= 4.00 ns  setup= -1.712  hold=  0.366
+SWEEP io=20% period= 3.50 ns  setup= -2.012  hold=  0.341
+SWEEP io= 0% period=10.00 ns  setup=  5.888  hold=  0.666
+SWEEP io= 0% period= 8.00 ns  setup=  3.888  hold=  0.566
+SWEEP io= 0% period= 7.00 ns  setup=  2.888  hold=  0.516
+SWEEP io= 0% period= 6.00 ns  setup=  1.888  hold=  0.466
+SWEEP io= 0% period= 5.00 ns  setup=  0.888  hold=  0.416
+SWEEP io= 0% period= 4.50 ns  setup=  0.388  hold=  0.391
+SWEEP io= 0% period= 4.00 ns  setup= -0.112  hold=  0.366
+SWEEP io= 0% period= 3.50 ns  setup= -0.612  hold=  0.341

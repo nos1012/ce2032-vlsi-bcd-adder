@@ -1,0 +1,6 @@
+Reading results/top_bcd_adder.gds ..
+    0.0s DRC section
+    0.0s BEOL section
+    3.2s OFFGRID-ANGLES section
+    3.2s Writing report database: /tmp/tmp.5ZCEzkeBQk/drc.lyrdb ..
+    3.2s Total violations: 0

@@ -1,0 +1,4 @@
+Reading results/top_bcd_adder.gds ..
+    0.0s Reading netlist: /tmp/tmp.5ZCEzkeBQk/lvs.cdl ..
+    0.8s Writing LVS database: /tmp/tmp.5ZCEzkeBQk/lvs.lvsdb ..
+INFO : Congratulations! Netlists match.

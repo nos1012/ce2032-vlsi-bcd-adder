@@ -1,5 +1,27 @@
 # Phase IV: logical effort and post-layout characterization
 
+## Demo command
+
+From the repository root in Ubuntu with Python 3.8+, Magic (SCMOS), Netgen
+LVS and Ngspice on `PATH`, run:
+
+```sh
+python3 phase4/run_phase4.py
+```
+
+The runner uses the Phase II C-PEX baseline and re-extracts the sized Magic
+layout. It checks DRC, LVS, all eight full-adder truth-table vectors and both
+CI-to-S delay improvements. It also runs the Logical Effort comparison and
+four-bit carry tests. Each run creates its own `phase4/runs/run-*/phase4/results/`
+directory with fresh logs and a `summary.txt` on success. Exit status `0`
+means PASS and a nonzero status means FAIL. The same command can be called
+from the future four-phase project runner.
+
+The final Phase IV measured result is the C-PEX comparison of the baseline
+and sized physical layouts. Legacy RC extraction and width-only carry sizing
+are diagnostic experiments documented below. The Phase III post-route timing
+report will establish the top-level BCD critical path separately.
+
 ## Status and scope
 
 The available full-custom layout is a 1-bit full adder, not the complete BCD adder. `task4_1_logical_effort.md` models the sensitized CI-to-S path of that cell. Its endpoint is a candidate critical path, not a demonstrated global BCD critical path: no Phase III gate-level timing report is available. The available LEVEL=1 models and SCMOS geometry are instructional, not foundry sign-off models. The work below completes a prototype sizing/layout/measurement cycle; absolute analytical-to-SPICE error and fabrication sign-off remain open.

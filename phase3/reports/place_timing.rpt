@@ -1,0 +1,35 @@
+Startpoint: cin (input port clocked by vclk)
+Endpoint: seg[2] (output port clocked by vclk)
+Path Group: vclk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock vclk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   2.000    2.000 v input external delay
+   0.033    2.033 v cin (in)
+   0.390    2.423 v _33_/X (sky130_fd_sc_hd__maj3_1)
+   0.406    2.829 v _36_/X (sky130_fd_sc_hd__maj3_1)
+   0.403    3.231 v _40_/X (sky130_fd_sc_hd__maj3_1)
+   0.253    3.484 ^ _44_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.164    3.648 v _46_/Y (sky130_fd_sc_hd__a21oi_1)
+   1.011    4.659 ^ _49_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.252    4.911 v _50_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.980    5.891 ^ _64_/Y (sky130_fd_sc_hd__o31ai_1)
+   0.001    5.891 ^ seg[2] (out)
+            5.891   data arrival time
+
+  10.000   10.000   clock vclk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+  -0.250    9.750   clock uncertainty
+   0.000    9.750   clock reconvergence pessimism
+  -2.000    7.750   output external delay
+            7.750   data required time
+-----------------------------------------------------------
+            7.750   data required time
+           -5.891   data arrival time
+-----------------------------------------------------------
+            1.859   slack (MET)
+
+

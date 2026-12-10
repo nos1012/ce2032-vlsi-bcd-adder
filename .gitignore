@@ -1,5 +1,7 @@
 *.vcd
 *.vvp
+phase4/runs/
+project_runs/
 phase4/vm_access_key
 phase4/vm_access_key.pub
 phase4/vm_known_hosts

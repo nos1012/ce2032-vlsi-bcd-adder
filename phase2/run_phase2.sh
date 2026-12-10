@@ -13,9 +13,11 @@ path search +.
 load nand2_euler
 magic::drc check
 magic::drc catchup
+magic::drc count total
 load full_adder
 magic::drc check
 magic::drc catchup
+magic::drc count total
 magic::extract style lambda=0.5
 magic::extract all
 magic::ext2spice lvs
