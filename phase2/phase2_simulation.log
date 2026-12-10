@@ -1,0 +1,65 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * exhaustive 1-bit full adder transient vectors, sampled after settling.
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                          5
+a                                            0
+b                                            0
+ci                                           0
+xfa.nab                                      5
+xfa.xu1.nstack                      -7.838e-24
+xfa.na_nab                                   5
+xfa.xu2.nstack                   -3.86606e-105
+xfa.nb_nab                                   5
+xfa.xu3.nstack                         4.29975
+xfa.p                              1.29457e-08
+xfa.xu4.nstack                     6.47287e-09
+xfa.npci                                     5
+xfa.xu5.nstack                    -7.78205e-14
+xfa.np_npci                                  5
+xfa.xu6.nstack                   -3.68255e-107
+xfa.nci_npci                                 5
+xfa.xu7.nstack                   -3.68252e-107
+s                                  1.29457e-08
+xfa.xu8.nstack                     6.47287e-09
+co                                 1.29457e-08
+xfa.xu9.nstack                     6.47287e-09
+vci#branch                                   0
+vb#branch                                    0
+va#branch                                    0
+vdd_src#branch                    -6.87395e-11
+
+ Reference value :  3.69750e-08 Reference value :  7.78950e-08
+No. of Data Rows : 8059
+s000                =  1.294574e-08
+co000               =  1.294574e-08
+s001                =  5.000000e+00
+co001               =  1.294574e-08
+s010                =  5.000000e+00
+co010               =  1.294574e-08
+s011                =  1.294574e-08
+co011               =  5.000000e+00
+s100                =  5.000000e+00
+co100               =  1.294574e-08
+s101                =  1.294574e-08
+co101               =  5.000000e+00
+s110                =  1.294574e-08
+co110               =  5.000000e+00
+s111                =  5.000000e+00
+co111               =  5.000000e+00
+tpdr_s              =  -1.168939e-12 targ=  1.004883e-08 trig=  1.005000e-08
+tpdf_s              =  -1.000000e-11 targ=  3.004000e-08 trig=  3.005000e-08
+tpdr_co             =  -9.936615e-12 targ=  3.004006e-08 trig=  3.005000e-08
+tpdf_co             =  9.941268e-12 targ=  4.015994e-08 trig=  4.015000e-08
+Note: Simulation executed from .control section 

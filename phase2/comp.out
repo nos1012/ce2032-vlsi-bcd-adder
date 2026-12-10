@@ -1,0 +1,28 @@
+Flattening unmatched subcell NAND2 in circuit FULL_ADDER (0)(9 instances)
+Flattening unmatched subcell nand2_euler in circuit full_adder (1)(9 instances)
+
+Subcircuit summary:
+Circuit 1: FULL_ADDER                      |Circuit 2: full_adder                      
+-------------------------------------------|-------------------------------------------
+pfet (18)                                  |pfet (18)                                  
+nfet (18)                                  |nfet (18)                                  
+Number of devices: 36                      |Number of devices: 36                      
+Number of nets: 23                         |Number of nets: 23                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: FULL_ADDER                      |Circuit 2: full_adder                      
+-------------------------------------------|-------------------------------------------
+S                                          |S                                          
+CO                                         |CO                                         
+GND                                        |GND                                        
+VDD                                        |VDD                                        
+A                                          |A                                          
+B                                          |B                                          
+CI                                         |CI                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes FULL_ADDER and full_adder are equivalent.
+Circuits match uniquely.

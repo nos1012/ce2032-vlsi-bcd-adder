@@ -1,0 +1,34 @@
+* Exhaustive 1-bit Full Adder transient vectors, sampled after settling.
+.include "full_adder_cmos.spice"
+
+VDD_SRC vdd 0 5
+VA a 0 PULSE(0 5 40n 0.1n 0.1n 40n 80n)
+VB b 0 PULSE(0 5 20n 0.1n 0.1n 20n 40n)
+VCI ci 0 PULSE(0 5 10n 0.1n 0.1n 10n 20n)
+XFA a b ci s co vdd 0 FULL_ADDER
+
+.control
+tran 0.01n 80n
+meas tran s000 find v(s) at=5n
+meas tran co000 find v(co) at=5n
+meas tran s001 find v(s) at=15n
+meas tran co001 find v(co) at=15n
+meas tran s010 find v(s) at=25n
+meas tran co010 find v(co) at=25n
+meas tran s011 find v(s) at=35n
+meas tran co011 find v(co) at=35n
+meas tran s100 find v(s) at=45n
+meas tran co100 find v(co) at=45n
+meas tran s101 find v(s) at=55n
+meas tran co101 find v(co) at=55n
+meas tran s110 find v(s) at=65n
+meas tran co110 find v(co) at=65n
+meas tran s111 find v(s) at=75n
+meas tran co111 find v(co) at=75n
+meas tran tpdr_s trig v(ci) val=2.5 rise=1 targ v(s) val=2.5 rise=1 td=5n
+meas tran tpdf_s trig v(ci) val=2.5 rise=2 targ v(s) val=2.5 fall=1 td=25n
+meas tran tpdr_co trig v(ci) val=2.5 rise=2 targ v(co) val=2.5 rise=1 td=25n
+meas tran tpdf_co trig v(ci) val=2.5 fall=2 targ v(co) val=2.5 fall=1 td=35n
+.endc
+
+.end

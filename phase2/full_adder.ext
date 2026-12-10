@@ -1,0 +1,299 @@
+timestamp 1795940834
+version 8.3
+tech scmos
+style lambda=0.5
+scale 1000 1000 50
+resistclasses 3800 3800 5000 81 81 34 1980000
+use nand2_euler nand2_euler_8 1 0 1040 0 1 0
+use nand2_euler nand2_euler_7 1 0 910 0 1 0
+use nand2_euler nand2_euler_6 1 0 780 0 1 0
+use nand2_euler nand2_euler_5 1 0 650 0 1 0
+use nand2_euler nand2_euler_4 1 0 520 0 1 0
+use nand2_euler nand2_euler_3 1 0 390 0 1 0
+use nand2_euler nand2_euler_2 1 0 260 0 1 0
+use nand2_euler nand2_euler_1 1 0 130 0 1 0
+use nand2_euler nand2_euler_0 1 0 0 0 1 0
+port "GND" 7 0 2 8 8 m1
+port "CI" 3 0 177 8 183 m3
+port "B" 2 0 167 8 173 m3
+port "A" 1 0 157 8 163 m3
+port "CO" 5 1172 267 1180 273 m3
+port "S" 4 1172 257 1180 263 m3
+port "VDD" 6 10 114 18 122 m1
+node "GND" 16 106.803 0 2 m1 0 0 0 0 0 0 7080 2372 0 0 0 0 0 0
+node "CI" 12 45.1437 0 177 m3 0 0 0 0 0 0 176 76 2004 692 7080 2372 0 0
+node "B" 12 41.5033 0 167 m3 0 0 0 0 0 0 96 56 1884 652 7080 2372 0 0
+node "A" 11 61.2905 0 157 m3 0 0 0 0 0 0 256 96 1764 612 7080 2372 0 0
+node "CO" 10 55.0058 1172 267 m3 0 0 0 0 0 0 16 16 1242 426 7080 2372 0 0
+node "S" 9 36.9578 1172 257 m3 0 0 0 0 0 0 16 16 1182 406 7080 2372 0 0
+node "NCI_NPCI" 13 48.8623 828 67 v 0 0 0 0 0 0 64 44 2544 872 7080 2372 0 0
+node "NP_NPCI" 13 50.7069 698 67 v 0 0 0 0 0 0 144 64 2424 832 7080 2372 0 0
+node "NPCI" 19 69.6953 568 67 v 0 0 0 0 0 0 160 100 4908 1684 7080 2372 0 0
+node "P" 15 61.6402 438 67 v 0 0 0 0 0 0 272 112 3426 1178 7080 2372 0 0
+node "NB_NAB" 12 43.825 308 67 v 0 0 0 0 0 0 64 44 2064 712 7080 2372 0 0
+node "NA_NAB" 12 44.8973 178 67 v 0 0 0 0 0 0 144 64 1944 672 7080 2372 0 0
+node "NAB" 17 65.343 48 67 v 0 0 0 0 0 0 320 140 3948 1364 7080 2372 0 0
+node "VDD" 12 127.792 10 114 m1 0 0 0 0 0 0 9440 2376 0 0 0 0 0 0
+cap "CO" "VDD" 0.729748
+cap "S" "NPCI" 0.511457
+cap "A" "NP_NPCI" 1.09315
+cap "NB_NAB" "B" 2.20187
+cap "NA_NAB" "CI" 1.02826
+cap "GND" "CI" 0.169714
+cap "P" "NPCI" 31.5901
+cap "S" "NP_NPCI" 0.511457
+cap "P" "NP_NPCI" 1.02826
+cap "NPCI" "B" 2.04583
+cap "NB_NAB" "NPCI" 2.05117
+cap "CO" "NAB" 0.511457
+cap "NA_NAB" "NCI_NPCI" 1.02291
+cap "GND" "NCI_NPCI" 0.0462857
+cap "NA_NAB" "VDD" 1.47589
+cap "NP_NPCI" "B" 1.02826
+cap "NB_NAB" "NP_NPCI" 1.02826
+cap "NP_NPCI" "NPCI" 32.4191
+cap "CI" "A" 1.09315
+cap "NA_NAB" "NAB" 31.9791
+cap "GND" "NAB" 0.293143
+cap "S" "CI" 0.511457
+cap "CI" "P" 1.54506
+cap "A" "NCI_NPCI" 1.08781
+cap "VDD" "A" 1.49229
+cap "S" "NCI_NPCI" 32.0964
+cap "NB_NAB" "CI" 1.02826
+cap "CI" "B" 30.5542
+cap "S" "VDD" 0.729748
+cap "P" "NCI_NPCI" 1.02291
+cap "VDD" "P" 2.22203
+cap "CI" "NPCI" 3.33478
+cap "NB_NAB" "NCI_NPCI" 1.02291
+cap "NCI_NPCI" "B" 1.02291
+cap "NB_NAB" "VDD" 1.4595
+cap "A" "NAB" 2.1863
+cap "VDD" "B" 1.4595
+cap "CI" "NP_NPCI" 1.02826
+cap "S" "NAB" 0.511457
+cap "NCI_NPCI" "NPCI" 2.86187
+cap "P" "NAB" 1.54506
+cap "VDD" "NPCI" 2.91899
+cap "CO" "NA_NAB" 0.511457
+cap "NCI_NPCI" "NP_NPCI" 30.5542
+cap "NB_NAB" "NAB" 1.02826
+cap "VDD" "NP_NPCI" 1.47589
+cap "NAB" "B" 3.23547
+cap "NAB" "NPCI" 2.05117
+cap "NP_NPCI" "NAB" 1.02826
+cap "GND" "NA_NAB" 0.123429
+cap "CO" "A" 0.543903
+cap "CI" "NCI_NPCI" 1.02291
+cap "S" "CO" 30.0298
+cap "CI" "VDD" 1.47589
+cap "CO" "P" 0.511457
+cap "CO" "NB_NAB" 0.511457
+cap "CO" "B" 0.511457
+cap "VDD" "NCI_NPCI" 1.4595
+cap "NA_NAB" "A" 1.09315
+cap "CI" "NAB" 31.5878
+cap "GND" "A" 0.246857
+cap "S" "NA_NAB" 0.511457
+cap "CO" "NPCI" 2.35041
+cap "NA_NAB" "P" 1.54506
+cap "CO" "NP_NPCI" 0.516803
+cap "GND" "P" 0.246857
+cap "NCI_NPCI" "NAB" 1.02291
+cap "VDD" "NAB" 2.95178
+cap "NA_NAB" "B" 1.02826
+cap "NB_NAB" "NA_NAB" 30.5542
+cap "NB_NAB" "GND" 0.0462857
+cap "GND" "B" 0.0925714
+cap "NA_NAB" "NPCI" 2.05117
+cap "GND" "NPCI" 0.138857
+cap "NA_NAB" "NP_NPCI" 1.02826
+cap "GND" "NP_NPCI" 0.123429
+cap "S" "A" 0.543903
+cap "P" "A" 1.6424
+cap "CO" "CI" 0.511457
+cap "S" "P" 0.511457
+cap "NB_NAB" "A" 1.08781
+cap "A" "B" 30.6138
+cap "S" "NB_NAB" 0.511457
+cap "S" "B" 0.511457
+cap "CO" "NCI_NPCI" 0.516803
+cap "NB_NAB" "P" 32.69
+cap "A" "NPCI" 2.17561
+cap "P" "B" 1.54506
+cap "nand2_euler_0/B" "nand2_euler_0/a_36_40#" 0.0278159
+cap "nand2_euler_0/B" "nand2_euler_0/GND" 0.449332
+cap "nand2_euler_0/A" "nand2_euler_0/VDD" 0.830297
+cap "nand2_euler_0/A" "nand2_euler_0/Y" 2.91944
+cap "nand2_euler_0/VDD" "nand2_euler_0/Y" 1.6655
+cap "nand2_euler_0/B" "nand2_euler_0/VDD" 1.54949
+cap "nand2_euler_0/B" "nand2_euler_0/Y" 0.918597
+cap "nand2_euler_0/A" "nand2_euler_0/a_36_40#" 0.0153195
+cap "nand2_euler_0/A" "nand2_euler_0/GND" 0.0810286
+cap "nand2_euler_1/Y" "nand2_euler_1/VDD" 0.618446
+cap "nand2_euler_1/VDD" "nand2_euler_1/A" 0.0153195
+cap "nand2_euler_1/Y" "nand2_euler_1/A" 2.91944
+cap "nand2_euler_1/GND" "nand2_euler_1/B" 0.365546
+cap "nand2_euler_1/VDD" "nand2_euler_1/B" 0.962019
+cap "nand2_euler_1/a_36_40#" "nand2_euler_1/B" 0.0278159
+cap "nand2_euler_1/VDD" "nand2_euler_1/Y" 1.04705
+cap "nand2_euler_1/VDD" "nand2_euler_1/B" 0.587467
+cap "nand2_euler_1/Y" "nand2_euler_1/B" 0.890363
+cap "nand2_euler_1/GND" "nand2_euler_1/A" 0.0810286
+cap "nand2_euler_1/VDD" "nand2_euler_1/A" 0.814978
+cap "nand2_euler_1/a_36_40#" "nand2_euler_1/A" 0.0153195
+cap "nand2_euler_2/a_36_40#" "nand2_euler_2/A" 0.0153195
+cap "nand2_euler_2/A" "nand2_euler_2/VDD" 0.0153195
+cap "nand2_euler_2/VDD" "nand2_euler_2/Y" -4.54747e-16
+cap "nand2_euler_2/GND" "nand2_euler_2/A" 0.0810286
+cap "nand2_euler_2/A" "nand2_euler_2/Y" 2.91944
+cap "nand2_euler_2/A" "nand2_euler_2/VDD" 0.814978
+cap "nand2_euler_2/B" "nand2_euler_2/VDD" 1.54949
+cap "nand2_euler_2/Y" "nand2_euler_2/VDD" 1.6655
+cap "nand2_euler_2/B" "nand2_euler_2/a_36_40#" 0.0278159
+cap "nand2_euler_2/B" "nand2_euler_2/Y" 0.918597
+cap "nand2_euler_2/B" "nand2_euler_3/GND" 0.449332
+cap "nand2_euler_3/Y" "nand2_euler_3/A" 2.91944
+cap "nand2_euler_3/Y" "nand2_euler_3/VDD" 1.6655
+cap "nand2_euler_3/Y" "nand2_euler_3/B" 0.918597
+cap "nand2_euler_3/GND" "nand2_euler_3/A" 0.0810286
+cap "nand2_euler_3/a_36_40#" "nand2_euler_3/A" 0.0153195
+cap "nand2_euler_3/VDD" "nand2_euler_3/A" 0.830297
+cap "nand2_euler_3/GND" "nand2_euler_3/B" 0.449332
+cap "nand2_euler_3/a_36_40#" "nand2_euler_3/B" 0.0278159
+cap "nand2_euler_3/VDD" "nand2_euler_3/B" 1.54949
+cap "nand2_euler_4/Y" "nand2_euler_4/VDD" 0.618446
+cap "nand2_euler_4/VDD" "nand2_euler_4/B" 0.587467
+cap "nand2_euler_4/a_36_40#" "nand2_euler_4/B" 0.0278159
+cap "nand2_euler_4/B" "nand2_euler_4/VDD" 0.962019
+cap "nand2_euler_4/A" "nand2_euler_4/VDD" 0.0153195
+cap "nand2_euler_4/GND" "nand2_euler_4/B" 0.449332
+cap "nand2_euler_4/A" "nand2_euler_4/a_36_40#" 0.0153195
+cap "nand2_euler_4/A" "nand2_euler_4/VDD" 0.814978
+cap "nand2_euler_4/Y" "nand2_euler_4/B" 0.918597
+cap "nand2_euler_4/A" "nand2_euler_4/GND" 0.0810286
+cap "nand2_euler_4/Y" "nand2_euler_4/VDD" 1.04705
+cap "nand2_euler_4/Y" "nand2_euler_4/A" 2.91944
+cap "nand2_euler_5/VDD" "nand2_euler_5/Y" 0.634652
+cap "nand2_euler_5/Y" "nand2_euler_5/A" 2.91944
+cap "nand2_euler_5/VDD" "nand2_euler_5/Y" 0.300537
+cap "nand2_euler_5/VDD" "nand2_euler_5/A" 0.0153195
+cap "nand2_euler_5/VDD" "nand2_euler_5/A" 0.814978
+cap "nand2_euler_5/A" "nand2_euler_5/GND" 0.0810286
+cap "nand2_euler_5/A" "nand2_euler_5/a_36_40#" 0.0153195
+cap "nand2_euler_5/B" "nand2_euler_5/VDD" 1.54949
+cap "nand2_euler_5/B" "nand2_euler_5/Y" 0.918597
+cap "nand2_euler_5/VDD" "nand2_euler_5/Y" 0.707612
+cap "nand2_euler_5/B" "nand2_euler_6/GND" 0.449332
+cap "nand2_euler_5/a_36_40#" "nand2_euler_5/B" 0.0278159
+cap "nand2_euler_6/a_36_40#" "nand2_euler_6/B" 0.0278159
+cap "nand2_euler_6/Y" "nand2_euler_6/A" 2.91944
+cap "nand2_euler_6/Y" "nand2_euler_6/B" 0.918597
+cap "nand2_euler_6/A" "nand2_euler_6/GND" 0.0472786
+cap "nand2_euler_6/GND" "nand2_euler_6/B" 0.449332
+cap "nand2_euler_6/Y" "nand2_euler_6/VDD" 1.6655
+cap "nand2_euler_6/A" "nand2_euler_6/VDD" 0.830297
+cap "nand2_euler_6/VDD" "nand2_euler_6/B" 1.54949
+cap "nand2_euler_6/A" "nand2_euler_6/a_36_40#" 0.0153195
+cap "nand2_euler_7/A" "nand2_euler_7/Y" 2.91944
+cap "nand2_euler_7/VDD" "nand2_euler_7/Y" 1.6655
+cap "nand2_euler_7/A" "nand2_euler_7/a_36_40#" 0.0153195
+cap "nand2_euler_7/Y" "nand2_euler_7/B" 0.918597
+cap "nand2_euler_7/a_36_40#" "nand2_euler_7/B" 0.0278159
+cap "nand2_euler_7/VDD" "nand2_euler_7/A" 0.830297
+cap "nand2_euler_7/VDD" "nand2_euler_7/B" 1.54949
+cap "nand2_euler_7/A" "nand2_euler_7/GND" 0.0810286
+cap "nand2_euler_7/GND" "nand2_euler_7/B" 0.449332
+cap "nand2_euler_8/Y" "nand2_euler_8/Y" 0.00557152
+cap "nand2_euler_8/B" "nand2_euler_8/GND" 0.0372332
+cap "nand2_euler_8/Y" "nand2_euler_8/VDD" 0.618446
+cap "nand2_euler_8/A" "nand2_euler_8/VDD" 0.0153195
+cap "nand2_euler_8/Y" "nand2_euler_8/B" 0.187069
+cap "nand2_euler_8/A" "nand2_euler_8/a_36_40#" 0.0153195
+cap "nand2_euler_8/A" "nand2_euler_8/VDD" 0.814978
+cap "nand2_euler_8/A" "nand2_euler_8/GND" 0.0810286
+cap "nand2_euler_8/B" "nand2_euler_8/VDD" 0.159168
+cap "nand2_euler_8/Y" "nand2_euler_8/B" 0.0372332
+cap "nand2_euler_8/B" "nand2_euler_8/a_36_40#" 0.0278159
+cap "nand2_euler_8/B" "nand2_euler_8/VDD" 0.240992
+cap "nand2_euler_8/Y" "nand2_euler_8/A" 2.91944
+cap "nand2_euler_8/Y" "nand2_euler_8/VDD" 1.04705
+cap "nand2_euler_8/VDD" "nand2_euler_8/Y" -4.54747e-16
+cap "nand2_euler_8/B" "nand2_euler_8/VDD" 1.14933
+cap "nand2_euler_8/B" "nand2_euler_8/Y" 0.694295
+cap "nand2_euler_8/B" "nand2_euler_8/GND" 0.412099
+cap "nand2_euler_0/VDD" "NAB" 0.42782
+cap "nand2_euler_0/VDD" "B" 0.42782
+cap "nand2_euler_0/VDD" "A" 0.444568
+cap "nand2_euler_1/VDD" "A" 0.444568
+cap "nand2_euler_1/VDD" "NA_NAB" 0.42782
+cap "nand2_euler_1/VDD" "NAB" 0.42782
+cap "NAB" "nand2_euler_2/VDD" 0.444568
+cap "nand2_euler_3/VDD" "NB_NAB" 0.42782
+cap "nand2_euler_3/VDD" "B" 0.42782
+cap "nand2_euler_3/VDD" "P" 0.42782
+cap "nand2_euler_3/VDD" "NB_NAB" 0.42782
+cap "NA_NAB" "nand2_euler_3/VDD" 0.444568
+cap "nand2_euler_4/VDD" "P" 0.444568
+cap "nand2_euler_4/VDD" "NPCI" 0.42782
+cap "nand2_euler_4/VDD" "CI" 0.42782
+cap "NP_NPCI" "nand2_euler_5/VDD" 0.222284
+cap "nand2_euler_5/VDD" "P" 0.444568
+cap "NP_NPCI" "nand2_euler_6/VDD" 0.205537
+cap "nand2_euler_6/VDD" "NPCI" 0.42782
+cap "NCI_NPCI" "nand2_euler_6/VDD" 0.42782
+cap "CI" "nand2_euler_6/VDD" 0.444568
+cap "nand2_euler_6/VDD" "NPCI" 0.42782
+cap "nand2_euler_7/VDD" "NP_NPCI" 0.444568
+cap "nand2_euler_7/VDD" "S" 0.42782
+cap "nand2_euler_7/VDD" "NCI_NPCI" 0.42782
+cap "nand2_euler_8/VDD" "NAB" 0.444568
+cap "nand2_euler_8/VDD" "CO" 0.42782
+cap "nand2_euler_8/VDD" "NPCI" 0.109537
+cap "nand2_euler_8/VDD" "NPCI" 0.318284
+merge "nand2_euler_8/VDD" "nand2_euler_7/VDD" -92.768 0 0 0 0 0 0 -6624 -1808 0 0 0 0 0 0
+merge "nand2_euler_7/VDD" "nand2_euler_6/VDD"
+merge "nand2_euler_6/VDD" "nand2_euler_5/VDD"
+merge "nand2_euler_5/VDD" "nand2_euler_4/VDD"
+merge "nand2_euler_4/VDD" "nand2_euler_3/VDD"
+merge "nand2_euler_3/VDD" "nand2_euler_2/VDD"
+merge "nand2_euler_2/VDD" "nand2_euler_1/VDD"
+merge "nand2_euler_1/VDD" "nand2_euler_0/VDD"
+merge "nand2_euler_0/VDD" "VDD"
+merge "nand2_euler_3/A" "nand2_euler_1/Y" -9.77171 0 0 0 0 0 0 -72 -46 -348 -128 -500 -105 0 0
+merge "nand2_euler_1/Y" "NA_NAB"
+merge "nand2_euler_7/B" "nand2_euler_6/Y" -6.89139 0 0 0 0 0 0 -30 -34 -348 -128 0 0 0 0
+merge "nand2_euler_6/Y" "NCI_NPCI"
+merge "nand2_euler_3/B" "nand2_euler_2/Y" -6.89139 0 0 0 0 0 0 -30 -34 -348 -128 0 0 0 0
+merge "nand2_euler_2/Y" "NB_NAB"
+merge "nand2_euler_8/GND" "nand2_euler_7/GND" -86.6723 0 0 0 0 0 0 -5400 -1914 0 0 0 0 0 0
+merge "nand2_euler_7/GND" "nand2_euler_6/GND"
+merge "nand2_euler_6/GND" "nand2_euler_5/GND"
+merge "nand2_euler_5/GND" "nand2_euler_4/GND"
+merge "nand2_euler_4/GND" "nand2_euler_3/GND"
+merge "nand2_euler_3/GND" "nand2_euler_2/GND"
+merge "nand2_euler_2/GND" "nand2_euler_1/GND"
+merge "nand2_euler_1/GND" "nand2_euler_0/GND"
+merge "nand2_euler_0/GND" "GND"
+merge "nand2_euler_1/A" "nand2_euler_0/A" -15.3425 0 0 0 0 0 0 -112 -60 -540 -192 -600 -206 0 0
+merge "nand2_euler_0/A" "A"
+merge "nand2_euler_8/B" "nand2_euler_6/B" -14.818 0 0 0 0 0 0 -58 -70 -696 -256 0 0 0 0
+merge "nand2_euler_6/B" "nand2_euler_5/B"
+merge "nand2_euler_5/B" "nand2_euler_4/Y"
+merge "nand2_euler_4/Y" "NPCI"
+merge "nand2_euler_8/A" "nand2_euler_2/A" -22.3667 0 0 0 0 0 0 -142 -94 -1068 -380 -600 -206 0 0
+merge "nand2_euler_2/A" "nand2_euler_1/B"
+merge "nand2_euler_1/B" "nand2_euler_0/Y"
+merge "nand2_euler_0/Y" "NAB"
+merge "nand2_euler_6/A" "nand2_euler_4/B" -11.2402 0 0 0 0 0 0 -70 -48 -348 -128 -600 -206 0 0
+merge "nand2_euler_4/B" "CI"
+merge "nand2_euler_5/A" "nand2_euler_4/A" -12.9355 0 0 0 0 0 0 -128 -76 -522 -192 0 0 0 0
+merge "nand2_euler_4/A" "nand2_euler_3/Y"
+merge "nand2_euler_3/Y" "P"
+merge "nand2_euler_7/Y" "S" -2.9281 0 0 0 0 0 0 -16 -16 -174 -64 0 0 0 0
+merge "nand2_euler_8/Y" "CO" -2.9281 0 0 0 0 0 0 -16 -16 -174 -64 0 0 0 0
+merge "nand2_euler_7/A" "nand2_euler_5/Y" -7.9318 0 0 0 0 0 0 -72 -46 -348 -128 0 0 0 0
+merge "nand2_euler_5/Y" "NP_NPCI"
+merge "nand2_euler_2/B" "nand2_euler_0/B" -12.0559 0 0 0 0 0 0 -28 -36 -600 -212 -600 -206 0 0
+merge "nand2_euler_0/B" "B"

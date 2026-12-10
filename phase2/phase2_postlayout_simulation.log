@@ -1,0 +1,56 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * post-layout (extracted scmos with parasitics) 1-bit full adder transient testbench.
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                          5
+a                                            0
+b                                            0
+ci                                           0
+xfa.nab                                      5
+xfa.na_nab                                   5
+xfa.nb_nab                                   5
+xfa.p                              1.29457e-08
+xfa.npci                                     5
+xfa.np_npci                                  5
+xfa.nci_npci                                 5
+s                                  1.29457e-08
+co                                 1.29457e-08
+vci#branch                                   0
+vb#branch                                    0
+va#branch                                    0
+vdd_src#branch                    -6.87358e-11
+
+ Reference value :  2.59650e-08 Reference value :  5.32950e-08
+No. of Data Rows : 8064
+s000                =  1.294580e-08
+co000               =  1.294569e-08
+s001                =  5.000000e+00
+co001               =  1.305185e-08
+s010                =  5.000000e+00
+co010               =  1.451864e-08
+s011                =  1.350363e-08
+co011               =  5.000000e+00
+s100                =  5.000000e+00
+co100               =  1.432800e-08
+s101                =  1.352678e-08
+co101               =  5.000000e+00
+s110                =  1.124972e-08
+co110               =  5.000000e+00
+s111                =  5.000000e+00
+co111               =  5.000000e+00
+tpdr_s              =  5.049027e-10 targ=  1.055490e-08 trig=  1.005000e-08
+tpdf_s              =  8.512959e-10 targ=  3.090130e-08 trig=  3.005000e-08
+tpdr_co             =  4.168047e-10 targ=  3.046680e-08 trig=  3.005000e-08
+tpdf_co             =  3.753168e-10 targ=  4.052532e-08 trig=  4.015000e-08
+Note: Simulation executed from .control section 
