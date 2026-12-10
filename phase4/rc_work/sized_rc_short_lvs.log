@@ -1,0 +1,32 @@
+Netgen 1.5.133 compiled on Thu Dec  1 22:32:11 UTC 2022
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file full_adder_sized_ref.spice
+Reading netlist file full_adder_sized_rc_short.spice
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+Comparison output logged to file sized_rc_short_compare.out
+Logging to file "sized_rc_short_compare.out" enabled
+Contents of circuit 1:  Circuit: 'FULL_ADDER'
+Circuit FULL_ADDER contains 36 device instances.
+  Class: pfet                  instances:  18
+  Class: nfet                  instances:  18
+Circuit contains 23 nets.
+Contents of circuit 2:  Circuit: 'full_adder_rc_short'
+Circuit full_adder_rc_short contains 36 device instances.
+  Class: pfet                  instances:  18
+  Class: nfet                  instances:  18
+Circuit contains 23 nets.
+
+Circuit 1 contains 36 devices, Circuit 2 contains 36 devices.
+Circuit 1 contains 23 nets,    Circuit 2 contains 23 nets.
+
+Netlists match uniquely.
+Result: Circuits match uniquely.
+Logging to file "sized_rc_short_compare.out" disabled
+LVS Done.

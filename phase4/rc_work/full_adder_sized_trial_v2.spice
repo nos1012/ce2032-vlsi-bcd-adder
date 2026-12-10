@@ -1,0 +1,49 @@
+* NGSPICE file created from full_adder_sized_trial_v2.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt nand2_euler A B Y VDD GND
+M1000 GND B a_36_40# Gnd nfet w=3u l=1u
++  ad=33p pd=28u as=15p ps=13u
+M1001 VDD A Y VDD pfet w=3u l=1u
++  ad=15p pd=13u as=21p ps=20u
+M1002 Y B VDD VDD pfet w=3u l=1u
++  ad=33p pd=28u as=15p ps=13u
+M1003 a_36_40# A Y Gnd nfet w=3u l=1u
++  ad=15p pd=13u as=21p ps=20u
+.ends
+
+.subckt nand2_u8_trial A B Y VDD GND
+M1000 Y B VDD VDD pfet w=16u l=1u
++  ad=0.176n pd=54u as=80p ps=26u
+M1001 a_36_36# A Y Gnd nfet w=16u l=1u
++  ad=80p pd=26u as=0.112n ps=46u
+M1002 GND B a_36_36# Gnd nfet w=16u l=1u
++  ad=0.176n pd=54u as=80p ps=26u
+M1003 VDD A Y VDD pfet w=16u l=1u
++  ad=80p pd=26u as=0.112n ps=46u
+.ends
+
+.subckt nand2_u6_trial A B Y VDD GND
+M1000 GND B a_36_40# Gnd nfet w=7u l=1u
++  ad=77p pd=36u as=35p ps=17u
+M1001 VDD A Y VDD pfet w=7u l=1u
++  ad=35p pd=17u as=49p ps=28u
+M1002 Y B VDD VDD pfet w=7u l=1u
++  ad=77p pd=36u as=35p ps=17u
+M1003 a_36_40# A Y Gnd nfet w=7u l=1u
++  ad=35p pd=17u as=49p ps=28u
+.ends
+
+.subckt full_adder_sized_trial_v2 A B CI S CO VDD GND
+Xnand2_euler_0 A B NAB VDD GND nand2_euler
+Xnand2_euler_1 A NAB NA_NAB VDD GND nand2_euler
+Xnand2_euler_2 NAB B NB_NAB VDD GND nand2_euler
+Xnand2_euler_3 NA_NAB NB_NAB P VDD GND nand2_euler
+Xnand2_u8_trial_0 NP_NPCI NCI_NPCI S VDD GND nand2_u8_trial
+Xnand2_euler_4 P CI NPCI VDD GND nand2_euler
+Xnand2_euler_5 CI NPCI NCI_NPCI VDD GND nand2_euler
+Xnand2_euler_6 NAB NPCI CO VDD GND nand2_euler
+Xnand2_u6_trial_0 P NPCI NP_NPCI VDD GND nand2_u6_trial
+.ends
+

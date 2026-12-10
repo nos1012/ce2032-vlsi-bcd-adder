@@ -1,0 +1,17 @@
+* CI -> S with P=1 (A=0, B=1); explicit output load and isolated transitions.
+.include "sizing_experiment.spice"
+.model nfet NMOS (LEVEL=1 VTO=0.7 KP=120u LAMBDA=0.02)
+.model pfet PMOS (LEVEL=1 VTO=-0.7 KP=50u LAMBDA=0.02)
+VDD_SRC vdd 0 5
+VA a 0 0
+VB b 0 5
+VCI ci 0 PULSE(0 5 10n 0.1n 0.1n 20n 40n)
+XFA a b ci s co vdd 0 full_adder
+CL s 0 20f
+.control
+tran 0.005n 60n
+meas tran tpdf_s trig v(ci) val=2.5 rise=1 targ v(s) val=2.5 fall=1
+meas tran tpdr_s trig v(ci) val=2.5 fall=1 targ v(s) val=2.5 rise=1
+wrdata results/ci_sum_sized.dat v(ci) v(s)
+.endc
+.end

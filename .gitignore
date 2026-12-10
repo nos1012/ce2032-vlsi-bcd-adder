@@ -1,3 +1,18 @@
 *.vcd
 *.vvp
+phase4/vm_access_key
+phase4/vm_access_key.pub
+phase4/vm_known_hosts
+phase4/results/*.dat
+phase4/rc_work/*
+phase4/rc_work/*.ext
+phase4/rc_work/*.nodes
+phase4/rc_work/*.sim
+phase4/rc_work/extract_rc.log
+phase4/rc_work/extract_rc_flat.log
+phase4/rc_work/extract_rc_npci.log
+phase4/rc_work/extract_rc_old.log
+phase4/rc_work/extract_rc_signal.log
+phase4/rc_work/rc_compare.out
+phase4/rc_work/rc_lvs.log
 

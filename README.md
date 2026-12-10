@@ -44,12 +44,13 @@ The project integrates both Front-End RTL design and Full-Custom Leaf-Cell layou
 ce2032-vlsi-bcd-adder/
 ├── README.md                      # Project documentation and quick-start guide
 │
-├── 📁 Phase I: Front-End RTL & Verification
+├── 📁 phase1/                     # Phase I: Front-End RTL & Verification
 │   ├── adder_4bit.sv              # 4-bit unsigned binary adder
 │   ├── correction_logic.sv        # BCD correction detector (raw_sum > 9 | raw_cout)
 │   ├── decoder_7seg.sv            # BCD to 7-segment active-high decoder
 │   ├── top_bcd_adder.sv           # Integrated top-level module
 │   ├── tb_top_bcd_adder.sv        # Automated self-checking testbench
+│   ├── phase1_combined.sv          # Optional single-file RTL alternative
 │   ├── phase1_simulation.log      # Log proving 200/200 test cases PASS
 │   └── bcd_adder_waveform.vcd     # Value Change Dump waveform for GTKWave
 │
@@ -88,6 +89,7 @@ cd ce2032-vlsi-bcd-adder
 #### On Windows (PowerShell) / Linux:
 ```bash
 # Compile and run simulation
+cd phase1
 iverilog -g2012 -s tb_top_bcd_adder -o bcd_adder_test.vvp \
   adder_4bit.sv correction_logic.sv decoder_7seg.sv top_bcd_adder.sv tb_top_bcd_adder.sv
 vvp bcd_adder_test.vvp
@@ -95,6 +97,8 @@ vvp bcd_adder_test.vvp
 # Open waveforms in GTKWave
 gtkwave bcd_adder_waveform.vcd
 ```
+
+Alternatively, compile `phase1_combined.sv` with `tb_top_bcd_adder.sv` in place of the four individual RTL files. Do not compile both RTL alternatives together.
 
 **Verification Results:**
 - 4 directed boundary cases tested (`3+4+0=7`, `5+5+0=10`, `9+9+1=19`, and invalid decoder code `12`).

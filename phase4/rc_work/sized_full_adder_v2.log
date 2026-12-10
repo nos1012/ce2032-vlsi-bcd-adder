@@ -1,0 +1,781 @@
+
+Magic 8.3 revision 685 - Compiled on Mon Oct 19 01:40:22 PM UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Input style lambda=1.0(gen): scaleFactor=100, multiplier=1
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+The following types are not handled by extraction and will be treated as non-electrical types:
+    bccdiffusion substrateopen glass 
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Using technology "scmos", version 8.2.8
+Cell full_adder_sized_trial_v2 couldn't be read
+No such file or directory
+Creating new cell
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1200.000 x 300.000  ( 0.000,  0.000), ( 1200.000,  300.000)  360000.000
+lambda:     1200 x 300     (     0,  0    ), (  1200,  300  )  360000    
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  0.000), ( 0.000,  0.000)
+lambda:        0 x 0       (     0,  0    ), (     0,  0    )
+Cell nand2_euler read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 130.000,  0.000), ( 130.000,  0.000)
+lambda:        0 x 0       (   130,  0    ), (   130,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 260.000,  0.000), ( 260.000,  0.000)
+lambda:        0 x 0       (   260,  0    ), (   260,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 390.000,  0.000), ( 390.000,  0.000)
+lambda:        0 x 0       (   390,  0    ), (   390,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 520.000,  0.000), ( 520.000,  0.000)
+lambda:        0 x 0       (   520,  0    ), (   520,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 650.000,  0.000), ( 650.000,  0.000)
+lambda:        0 x 0       (   650,  0    ), (   650,  0    )
+Cell nand2_u6_trial read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 780.000,  0.000), ( 780.000,  0.000)
+lambda:        0 x 0       (   780,  0    ), (   780,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 910.000,  0.000), ( 910.000,  0.000)
+lambda:        0 x 0       (   910,  0    ), (   910,  0    )
+Cell nand2_u8_trial read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 1040.000,  0.000), ( 1040.000,  0.000)
+lambda:        0 x 0       (  1040,  0    ), (  1040,  0    )
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 8.000   ( 0.000,  114.000), ( 1180.000,  122.000)  9440.000  
+lambda:     1180 x 8       (     0,  114  ), (  1180,  122  )  9440      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  2.000), ( 1180.000,  8.000)  7080.000  
+lambda:     1180 x 6       (     0,  2    ), (  1180,  8    )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  157.000), ( 1180.000,  163.000)  7080.000  
+lambda:     1180 x 6       (     0,  157  ), (  1180,  163  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  157.000), ( 20.000,  163.000)  60.000    
+lambda:       10 x 6       (    10,  157  ), (    20,  163  )  60        
+Moving label "A" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  16.000 x 8.000   ( 24.000,  15.000), ( 40.000,  23.000)  128.000   
+lambda:       16 x 8       (    24,  15   ), (    40,  23   )  128       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 26.000,  17.000), ( 30.000,  21.000)  16.000    
+lambda:        4 x 4       (    26,  17   ), (    30,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 147.000  ( 25.000,  16.000), ( 31.000,  163.000)  882.000   
+lambda:        6 x 147     (    25,  16   ), (    31,  163  )  882       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 26.000,  158.000), ( 30.000,  162.000)  16.000    
+lambda:        4 x 4       (    26,  158  ), (    30,  162  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  16.000 x 8.000   ( 154.000,  15.000), ( 170.000,  23.000)  128.000   
+lambda:       16 x 8       (   154,  15   ), (   170,  23   )  128       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 156.000,  17.000), ( 160.000,  21.000)  16.000    
+lambda:        4 x 4       (   156,  17   ), (   160,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 147.000  ( 155.000,  16.000), ( 161.000,  163.000)  882.000   
+lambda:        6 x 147     (   155,  16   ), (   161,  163  )  882       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 156.000,  158.000), ( 160.000,  162.000)  16.000    
+lambda:        4 x 4       (   156,  158  ), (   160,  162  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  167.000), ( 1180.000,  173.000)  7080.000  
+lambda:     1180 x 6       (     0,  167  ), (  1180,  173  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  167.000), ( 20.000,  173.000)  60.000    
+lambda:       10 x 6       (    10,  167  ), (    20,  173  )  60        
+Moving label "B" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 8.000   ( 59.000,  15.000), ( 65.000,  23.000)  48.000    
+lambda:        6 x 8       (    59,  15   ), (    65,  23   )  48        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 60.000,  17.000), ( 64.000,  21.000)  16.000    
+lambda:        4 x 4       (    60,  17   ), (    64,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 157.000  ( 59.000,  16.000), ( 65.000,  173.000)  942.000   
+lambda:        6 x 157     (    59,  16   ), (    65,  173  )  942       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 60.000,  168.000), ( 64.000,  172.000)  16.000    
+lambda:        4 x 4       (    60,  168  ), (    64,  172  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 8.000   ( 319.000,  15.000), ( 325.000,  23.000)  48.000    
+lambda:        6 x 8       (   319,  15   ), (   325,  23   )  48        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 320.000,  17.000), ( 324.000,  21.000)  16.000    
+lambda:        4 x 4       (   320,  17   ), (   324,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 157.000  ( 319.000,  16.000), ( 325.000,  173.000)  942.000   
+lambda:        6 x 157     (   319,  16   ), (   325,  173  )  942       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 320.000,  168.000), ( 324.000,  172.000)  16.000    
+lambda:        4 x 4       (   320,  168  ), (   324,  172  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  177.000), ( 1180.000,  183.000)  7080.000  
+lambda:     1180 x 6       (     0,  177  ), (  1180,  183  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  177.000), ( 20.000,  183.000)  60.000    
+lambda:       10 x 6       (    10,  177  ), (    20,  183  )  60        
+Moving label "CI" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 8.000   ( 579.000,  15.000), ( 585.000,  23.000)  48.000    
+lambda:        6 x 8       (   579,  15   ), (   585,  23   )  48        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 580.000,  17.000), ( 584.000,  21.000)  16.000    
+lambda:        4 x 4       (   580,  17   ), (   584,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 167.000  ( 579.000,  16.000), ( 585.000,  183.000)  1002.000  
+lambda:        6 x 167     (   579,  16   ), (   585,  183  )  1002      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 580.000,  178.000), ( 584.000,  182.000)  16.000    
+lambda:        4 x 4       (   580,  178  ), (   584,  182  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  16.000 x 8.000   ( 804.000,  15.000), ( 820.000,  23.000)  128.000   
+lambda:       16 x 8       (   804,  15   ), (   820,  23   )  128       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 806.000,  17.000), ( 810.000,  21.000)  16.000    
+lambda:        4 x 4       (   806,  17   ), (   810,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 167.000  ( 805.000,  16.000), ( 811.000,  183.000)  1002.000  
+lambda:        6 x 167     (   805,  16   ), (   811,  183  )  1002      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 806.000,  178.000), ( 810.000,  182.000)  16.000    
+lambda:        4 x 4       (   806,  178  ), (   810,  182  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  187.000), ( 1180.000,  193.000)  7080.000  
+lambda:     1180 x 6       (     0,  187  ), (  1180,  193  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  187.000), ( 20.000,  193.000)  60.000    
+lambda:       10 x 6       (    10,  187  ), (    20,  193  )  60        
+Moving label "NAB" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 48.000,  67.000), ( 52.000,  71.000)  16.000    
+lambda:        4 x 4       (    48,  67   ), (    52,  71   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 127.000  ( 47.000,  66.000), ( 53.000,  193.000)  762.000   
+lambda:        6 x 127     (    47,  66   ), (    53,  193  )  762       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 48.000,  188.000), ( 52.000,  192.000)  16.000    
+lambda:        4 x 4       (    48,  188  ), (    52,  192  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 8.000   ( 189.000,  15.000), ( 195.000,  23.000)  48.000    
+lambda:        6 x 8       (   189,  15   ), (   195,  23   )  48        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 190.000,  17.000), ( 194.000,  21.000)  16.000    
+lambda:        4 x 4       (   190,  17   ), (   194,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 177.000  ( 189.000,  16.000), ( 195.000,  193.000)  1062.000  
+lambda:        6 x 177     (   189,  16   ), (   195,  193  )  1062      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 190.000,  188.000), ( 194.000,  192.000)  16.000    
+lambda:        4 x 4       (   190,  188  ), (   194,  192  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  16.000 x 8.000   ( 284.000,  15.000), ( 300.000,  23.000)  128.000   
+lambda:       16 x 8       (   284,  15   ), (   300,  23   )  128       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 286.000,  17.000), ( 290.000,  21.000)  16.000    
+lambda:        4 x 4       (   286,  17   ), (   290,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 177.000  ( 285.000,  16.000), ( 291.000,  193.000)  1062.000  
+lambda:        6 x 177     (   285,  16   ), (   291,  193  )  1062      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 286.000,  188.000), ( 290.000,  192.000)  16.000    
+lambda:        4 x 4       (   286,  188  ), (   290,  192  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  16.000 x 8.000   ( 1064.000,  15.000), ( 1080.000,  23.000)  128.000   
+lambda:       16 x 8       (  1064,  15   ), (  1080,  23   )  128       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 1066.000,  17.000), ( 1070.000,  21.000)  16.000    
+lambda:        4 x 4       (  1066,  17   ), (  1070,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 177.000  ( 1065.000,  16.000), ( 1071.000,  193.000)  1062.000  
+lambda:        6 x 177     (  1065,  16   ), (  1071,  193  )  1062      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 1066.000,  188.000), ( 1070.000,  192.000)  16.000    
+lambda:        4 x 4       (  1066,  188  ), (  1070,  192  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  197.000), ( 1180.000,  203.000)  7080.000  
+lambda:     1180 x 6       (     0,  197  ), (  1180,  203  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  197.000), ( 20.000,  203.000)  60.000    
+lambda:       10 x 6       (    10,  197  ), (    20,  203  )  60        
+Moving label "NA_NAB" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 178.000,  67.000), ( 182.000,  71.000)  16.000    
+lambda:        4 x 4       (   178,  67   ), (   182,  71   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 137.000  ( 177.000,  66.000), ( 183.000,  203.000)  822.000   
+lambda:        6 x 137     (   177,  66   ), (   183,  203  )  822       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 178.000,  198.000), ( 182.000,  202.000)  16.000    
+lambda:        4 x 4       (   178,  198  ), (   182,  202  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  16.000 x 8.000   ( 414.000,  15.000), ( 430.000,  23.000)  128.000   
+lambda:       16 x 8       (   414,  15   ), (   430,  23   )  128       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 416.000,  17.000), ( 420.000,  21.000)  16.000    
+lambda:        4 x 4       (   416,  17   ), (   420,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 187.000  ( 415.000,  16.000), ( 421.000,  203.000)  1122.000  
+lambda:        6 x 187     (   415,  16   ), (   421,  203  )  1122      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 416.000,  198.000), ( 420.000,  202.000)  16.000    
+lambda:        4 x 4       (   416,  198  ), (   420,  202  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  207.000), ( 1180.000,  213.000)  7080.000  
+lambda:     1180 x 6       (     0,  207  ), (  1180,  213  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  207.000), ( 20.000,  213.000)  60.000    
+lambda:       10 x 6       (    10,  207  ), (    20,  213  )  60        
+Moving label "NB_NAB" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 308.000,  67.000), ( 312.000,  71.000)  16.000    
+lambda:        4 x 4       (   308,  67   ), (   312,  71   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 147.000  ( 307.000,  66.000), ( 313.000,  213.000)  882.000   
+lambda:        6 x 147     (   307,  66   ), (   313,  213  )  882       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 308.000,  208.000), ( 312.000,  212.000)  16.000    
+lambda:        4 x 4       (   308,  208  ), (   312,  212  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 8.000   ( 449.000,  15.000), ( 455.000,  23.000)  48.000    
+lambda:        6 x 8       (   449,  15   ), (   455,  23   )  48        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 450.000,  17.000), ( 454.000,  21.000)  16.000    
+lambda:        4 x 4       (   450,  17   ), (   454,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 197.000  ( 449.000,  16.000), ( 455.000,  213.000)  1182.000  
+lambda:        6 x 197     (   449,  16   ), (   455,  213  )  1182      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 450.000,  208.000), ( 454.000,  212.000)  16.000    
+lambda:        4 x 4       (   450,  208  ), (   454,  212  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  217.000), ( 1180.000,  223.000)  7080.000  
+lambda:     1180 x 6       (     0,  217  ), (  1180,  223  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  217.000), ( 20.000,  223.000)  60.000    
+lambda:       10 x 6       (    10,  217  ), (    20,  223  )  60        
+Moving label "P" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 438.000,  67.000), ( 442.000,  71.000)  16.000    
+lambda:        4 x 4       (   438,  67   ), (   442,  71   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 157.000  ( 437.000,  66.000), ( 443.000,  223.000)  942.000   
+lambda:        6 x 157     (   437,  66   ), (   443,  223  )  942       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 438.000,  218.000), ( 442.000,  222.000)  16.000    
+lambda:        4 x 4       (   438,  218  ), (   442,  222  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  16.000 x 8.000   ( 544.000,  15.000), ( 560.000,  23.000)  128.000   
+lambda:       16 x 8       (   544,  15   ), (   560,  23   )  128       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 546.000,  17.000), ( 550.000,  21.000)  16.000    
+lambda:        4 x 4       (   546,  17   ), (   550,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 207.000  ( 545.000,  16.000), ( 551.000,  223.000)  1242.000  
+lambda:        6 x 207     (   545,  16   ), (   551,  223  )  1242      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 546.000,  218.000), ( 550.000,  222.000)  16.000    
+lambda:        4 x 4       (   546,  218  ), (   550,  222  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  16.000 x 8.000   ( 674.000,  15.000), ( 690.000,  23.000)  128.000   
+lambda:       16 x 8       (   674,  15   ), (   690,  23   )  128       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 676.000,  17.000), ( 680.000,  21.000)  16.000    
+lambda:        4 x 4       (   676,  17   ), (   680,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 207.000  ( 675.000,  16.000), ( 681.000,  223.000)  1242.000  
+lambda:        6 x 207     (   675,  16   ), (   681,  223  )  1242      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 676.000,  218.000), ( 680.000,  222.000)  16.000    
+lambda:        4 x 4       (   676,  218  ), (   680,  222  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  227.000), ( 1180.000,  233.000)  7080.000  
+lambda:     1180 x 6       (     0,  227  ), (  1180,  233  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  227.000), ( 20.000,  233.000)  60.000    
+lambda:       10 x 6       (    10,  227  ), (    20,  233  )  60        
+Moving label "NPCI" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 568.000,  67.000), ( 572.000,  71.000)  16.000    
+lambda:        4 x 4       (   568,  67   ), (   572,  71   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 167.000  ( 567.000,  66.000), ( 573.000,  233.000)  1002.000  
+lambda:        6 x 167     (   567,  66   ), (   573,  233  )  1002      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 568.000,  228.000), ( 572.000,  232.000)  16.000    
+lambda:        4 x 4       (   568,  228  ), (   572,  232  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 8.000   ( 709.000,  15.000), ( 715.000,  23.000)  48.000    
+lambda:        6 x 8       (   709,  15   ), (   715,  23   )  48        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 710.000,  17.000), ( 714.000,  21.000)  16.000    
+lambda:        4 x 4       (   710,  17   ), (   714,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 217.000  ( 709.000,  16.000), ( 715.000,  233.000)  1302.000  
+lambda:        6 x 217     (   709,  16   ), (   715,  233  )  1302      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 710.000,  228.000), ( 714.000,  232.000)  16.000    
+lambda:        4 x 4       (   710,  228  ), (   714,  232  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 8.000   ( 839.000,  15.000), ( 845.000,  23.000)  48.000    
+lambda:        6 x 8       (   839,  15   ), (   845,  23   )  48        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 840.000,  17.000), ( 844.000,  21.000)  16.000    
+lambda:        4 x 4       (   840,  17   ), (   844,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 217.000  ( 839.000,  16.000), ( 845.000,  233.000)  1302.000  
+lambda:        6 x 217     (   839,  16   ), (   845,  233  )  1302      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 840.000,  228.000), ( 844.000,  232.000)  16.000    
+lambda:        4 x 4       (   840,  228  ), (   844,  232  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 8.000   ( 1099.000,  15.000), ( 1105.000,  23.000)  48.000    
+lambda:        6 x 8       (  1099,  15   ), (  1105,  23   )  48        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 1100.000,  17.000), ( 1104.000,  21.000)  16.000    
+lambda:        4 x 4       (  1100,  17   ), (  1104,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 217.000  ( 1099.000,  16.000), ( 1105.000,  233.000)  1302.000  
+lambda:        6 x 217     (  1099,  16   ), (  1105,  233  )  1302      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 1100.000,  228.000), ( 1104.000,  232.000)  16.000    
+lambda:        4 x 4       (  1100,  228  ), (  1104,  232  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  237.000), ( 1180.000,  243.000)  7080.000  
+lambda:     1180 x 6       (     0,  237  ), (  1180,  243  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  237.000), ( 20.000,  243.000)  60.000    
+lambda:       10 x 6       (    10,  237  ), (    20,  243  )  60        
+Moving label "NP_NPCI" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 698.000,  67.000), ( 702.000,  71.000)  16.000    
+lambda:        4 x 4       (   698,  67   ), (   702,  71   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 177.000  ( 697.000,  66.000), ( 703.000,  243.000)  1062.000  
+lambda:        6 x 177     (   697,  66   ), (   703,  243  )  1062      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 698.000,  238.000), ( 702.000,  242.000)  16.000    
+lambda:        4 x 4       (   698,  238  ), (   702,  242  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  16.000 x 8.000   ( 934.000,  15.000), ( 950.000,  23.000)  128.000   
+lambda:       16 x 8       (   934,  15   ), (   950,  23   )  128       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 936.000,  17.000), ( 940.000,  21.000)  16.000    
+lambda:        4 x 4       (   936,  17   ), (   940,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 227.000  ( 935.000,  16.000), ( 941.000,  243.000)  1362.000  
+lambda:        6 x 227     (   935,  16   ), (   941,  243  )  1362      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 936.000,  238.000), ( 940.000,  242.000)  16.000    
+lambda:        4 x 4       (   936,  238  ), (   940,  242  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  247.000), ( 1180.000,  253.000)  7080.000  
+lambda:     1180 x 6       (     0,  247  ), (  1180,  253  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  247.000), ( 20.000,  253.000)  60.000    
+lambda:       10 x 6       (    10,  247  ), (    20,  253  )  60        
+Moving label "NCI_NPCI" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 828.000,  67.000), ( 832.000,  71.000)  16.000    
+lambda:        4 x 4       (   828,  67   ), (   832,  71   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 187.000  ( 827.000,  66.000), ( 833.000,  253.000)  1122.000  
+lambda:        6 x 187     (   827,  66   ), (   833,  253  )  1122      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 828.000,  248.000), ( 832.000,  252.000)  16.000    
+lambda:        4 x 4       (   828,  248  ), (   832,  252  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 8.000   ( 969.000,  15.000), ( 975.000,  23.000)  48.000    
+lambda:        6 x 8       (   969,  15   ), (   975,  23   )  48        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 970.000,  17.000), ( 974.000,  21.000)  16.000    
+lambda:        4 x 4       (   970,  17   ), (   974,  21   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 237.000  ( 969.000,  16.000), ( 975.000,  253.000)  1422.000  
+lambda:        6 x 237     (   969,  16   ), (   975,  253  )  1422      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 970.000,  248.000), ( 974.000,  252.000)  16.000    
+lambda:        4 x 4       (   970,  248  ), (   974,  252  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  257.000), ( 1180.000,  263.000)  7080.000  
+lambda:     1180 x 6       (     0,  257  ), (  1180,  263  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  257.000), ( 20.000,  263.000)  60.000    
+lambda:       10 x 6       (    10,  257  ), (    20,  263  )  60        
+Moving label "S" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   8.000 x 14.000  ( 956.000,  66.000), ( 964.000,  80.000)  112.000   
+lambda:        8 x 14      (   956,  66   ), (   964,  80   )  112       
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 958.000,  74.000), ( 962.000,  78.000)  16.000    
+lambda:        4 x 4       (   958,  74   ), (   962,  78   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 190.000  ( 957.000,  73.000), ( 963.000,  263.000)  1140.000  
+lambda:        6 x 190     (   957,  73   ), (   963,  263  )  1140      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 958.000,  258.000), ( 962.000,  262.000)  16.000    
+lambda:        4 x 4       (   958,  258  ), (   962,  262  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1180.000 x 6.000   ( 0.000,  267.000), ( 1180.000,  273.000)  7080.000  
+lambda:     1180 x 6       (     0,  267  ), (  1180,  273  )  7080      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  10.000 x 6.000   ( 10.000,  267.000), ( 20.000,  273.000)  60.000    
+lambda:       10 x 6       (    10,  267  ), (    20,  273  )  60        
+Moving label "CO" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 1088.000,  67.000), ( 1092.000,  71.000)  16.000    
+lambda:        4 x 4       (  1088,  67   ), (  1092,  71   )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.000 x 207.000  ( 1087.000,  66.000), ( 1093.000,  273.000)  1242.000  
+lambda:        6 x 207     (  1087,  66   ), (  1093,  273  )  1242      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.000 x 4.000   ( 1088.000,  268.000), ( 1092.000,  272.000)  16.000    
+lambda:        4 x 4       (  1088,  268  ), (  1092,  272  )  16        
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   8.000 x 6.000   ( 0.000,  157.000), ( 8.000,  163.000)  48.000    
+lambda:        8 x 6       (     0,  157  ), (     8,  163  )  48        
+Moving label "A" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   8.000 x 6.000   ( 0.000,  167.000), ( 8.000,  173.000)  48.000    
+lambda:        8 x 6       (     0,  167  ), (     8,  173  )  48        
+Moving label "B" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   8.000 x 6.000   ( 0.000,  177.000), ( 8.000,  183.000)  48.000    
+lambda:        8 x 6       (     0,  177  ), (     8,  183  )  48        
+Moving label "CI" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   8.000 x 6.000   ( 1172.000,  257.000), ( 1180.000,  263.000)  48.000    
+lambda:        8 x 6       (  1172,  257  ), (  1180,  263  )  48        
+Moving label "S" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   8.000 x 6.000   ( 1172.000,  267.000), ( 1180.000,  273.000)  48.000    
+lambda:        8 x 6       (  1172,  267  ), (  1180,  273  )  48        
+Moving label "CO" from space to metal3 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   8.000 x 8.000   ( 10.000,  114.000), ( 18.000,  122.000)  64.000    
+lambda:        8 x 8       (    10,  114  ), (    18,  122  )  64        
+Moving label "VDD" from space to metal1 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   8.000 x 6.000   ( 0.000,  2.000), ( 8.000,  8.000)  48.000    
+lambda:        8 x 6       (     0,  2    ), (     8,  8    )  48        
+Moving label "GND" from space to metal1 in cell full_adder_sized_trial_v2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1200.000 x 300.000  ( 0.000,  0.000), ( 1200.000,  300.000)  360000.000
+lambda:     1200 x 300     (     0,  0    ), (  1200,  300  )  360000    
+Saved SCMOS Full Adder layout with nine NAND2 instances.
+Total DRC errors found: 0
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Extraction style is now "lambda=0.5"
+Extracting nand2_euler into nand2_euler.ext:
+Processing nand2_euler
+Extracting nand2_u8_trial into nand2_u8_trial.ext:
+Processing nand2_u8_trial
+Extracting nand2_u6_trial into nand2_u6_trial.ext:
+Processing nand2_u6_trial
+Extracting full_adder_sized_trial_v2 into full_adder_sized_trial_v2.ext:
+Processing full_adder_sized_trial_v2
+exttospice finished.
+exttospice finished.

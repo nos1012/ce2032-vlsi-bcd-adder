@@ -1,0 +1,206 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * experimental rc extraction: same stimulus and load as ci_sum_pex_tb.cir.
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                          5
+a                                            0
+b                                            5
+ci                                           0
+xfa.a_166_40.t0                      6.012e-13
+xfa.a.t0                                     0
+xfa.na_nab.t1                                5
+xfa.a_686_40.t0                    6.47457e-09
+xfa.p.t3                                     5
+xfa.np_npci.t1                     1.29474e-08
+xfa.vdd.t1                                   5
+xfa.ci.t0                                    0
+xfa.nci_npci.t0                              5
+xfa.gnd.t4                           1.002e-12
+xfa.b.t0                                     5
+xfa.a_296_40.t0                    6.47387e-09
+xfa.gnd.t6                          1.6032e-12
+xfa.npci.t3                                  5
+xfa.a_816_40.t1                     1.6032e-12
+xfa.a_556_40.t1                        4.29605
+xfa.p.t4                                     5
+xfa.npci.t2                                  5
+xfa.nab.t0                                   5
+xfa.b.t1                                     5
+xfa.vdd.t14                                  5
+xfa.gnd.t5                          1.6032e-12
+xfa.npci.t4                                  5
+xfa.a_686_40.t1                    6.47447e-09
+xfa.a_426_40.t1                        4.29969
+xfa.na_nab.t3                                5
+xfa.p.t0                                     5
+xfa.a_946_40.t0                     1.7034e-12
+xfa.np_npci.t3                     1.29476e-08
+xfa.s.t1                                     5
+xfa.a_1076_40.t1                   6.47477e-09
+xfa.nab.t3                                   5
+xfa.co.t2                          1.29476e-08
+xfa.a_816_40.t0                     1.6032e-12
+xfa.ci.t1                                    0
+xfa.nci_npci.t1                              5
+xfa.vdd.t7                                   5
+xfa.a.t1                                     0
+xfa.nab.t1                                   5
+xfa.gnd.t3                           3.006e-13
+xfa.b.t2                                     5
+xfa.a_36_40.t0                       3.006e-13
+xfa.a_36_40.t1                       3.006e-13
+xfa.a.t2                                     0
+xfa.nab.t2                                   5
+xfa.na_nab.t2                                5
+xfa.nab.t4                                   5
+xfa.vdd.t16                                  5
+xfa.npci.t0                                  5
+xfa.ci.t2                                    0
+xfa.vdd.t0                                   5
+xfa.vdd.t2                                   5
+xfa.nab.t5                                   5
+xfa.nb_nab.t1                       1.2947e-08
+xfa.s.t2                                     5
+xfa.nci_npci.t3                              5
+xfa.vdd.t15                                  5
+xfa.p.t2                                     5
+xfa.nb_nab.t3                       1.2947e-08
+xfa.vdd.t11                                  5
+xfa.vdd.t10                                  5
+xfa.p.t5                                     5
+xfa.np_npci.t2                     1.29476e-08
+xfa.co.t0                          1.29478e-08
+xfa.npci.t5                                  5
+xfa.vdd.t17                                  5
+xfa.vdd.t6                                   5
+xfa.a.t3                                     0
+xfa.na_nab.t0                                5
+xfa.gnd.t8                           6.012e-13
+xfa.nab.t6                                   5
+xfa.a_166_40.t1                      6.012e-13
+xfa.nb_nab.t0                       1.2947e-08
+xfa.b.t3                                     5
+xfa.vdd.t5                                   5
+xfa.nci_npci.t2                              5
+xfa.npci.t6                                  5
+xfa.vdd.t4                                   5
+xfa.vdd.t9                                   5
+xfa.p.t6                                     5
+xfa.npci.t1                                  5
+xfa.gnd.t0                          1.3026e-12
+xfa.ci.t3                                    0
+xfa.a_556_40.t0                        4.29605
+xfa.np_npci.t0                     1.29476e-08
+xfa.npci.t7                                  5
+xfa.vdd.t3                                   5
+xfa.vdd.t12                                  5
+xfa.np_npci.t4                     1.29476e-08
+xfa.s.t0                                     5
+xfa.a_296_40.t1                    6.47397e-09
+xfa.nab.t7                                   5
+xfa.nb_nab.t2                      1.29468e-08
+xfa.vdd.t8                                   5
+xfa.na_nab.t4                                5
+xfa.p.t1                                     5
+xfa.vdd.t13                                  5
+xfa.nab.t8                                   5
+xfa.co.t1                          1.29478e-08
+xfa.gnd.t1                          1.1022e-12
+xfa.nb_nab.t4                       1.2947e-08
+xfa.a_426_40.t0                        4.29969
+xfa.gnd.t7                          1.7034e-12
+xfa.nci_npci.t4                              5
+xfa.a_946_40.t1                     1.7034e-12
+xfa.gnd.t2                          1.8036e-12
+xfa.npci.t8                                  5
+xfa.a_1076_40.t0                   6.47467e-09
+xfa.a.n0                                     0
+xfa.na_nab.n2                                5
+xfa.na_nab.n0                                5
+xfa.na_nab.n1                                5
+xfa.na_nab                                   5
+xfa.p.n3                                     5
+xfa.p.n0                                     5
+xfa.p.n1                                     5
+xfa.p                                        5
+xfa.p.n2                                     5
+xfa.np_npci.n2                     1.29475e-08
+xfa.np_npci.n0                     1.29476e-08
+xfa.np_npci.n1                     1.29476e-08
+xfa.np_npci                        1.29476e-08
+xfa.ci.n0                                    0
+xfa.nci_npci.n2                              5
+xfa.nci_npci.n0                              5
+xfa.nci_npci.n1                              5
+xfa.nci_npci                                 5
+xfa.vdd.n0                                   5
+xfa.vdd.n1                                   5
+xfa.vdd.n2                                   5
+xfa.vdd.n3                                   5
+xfa.vdd.n4                                   5
+xfa.vdd.n5                                   5
+xfa.vdd.n6                                   5
+xfa.vdd.n7                                   5
+xfa.vdd.n8                                   5
+xfa.vdd.n9                                   5
+xfa.vdd.n16                                  5
+xfa.vdd.n15                                  5
+xfa.vdd.n14                                  5
+xfa.vdd.n13                                  5
+xfa.vdd.n12                                  5
+xfa.vdd.n11                                  5
+xfa.vdd.n10                                  5
+xfa.b.n0                                     5
+xfa.gnd.n0                          1.7034e-12
+xfa.gnd.n1                          1.6032e-12
+xfa.gnd.n2                           1.503e-12
+xfa.gnd.n3                          1.3026e-12
+xfa.gnd.n4                          1.1022e-12
+xfa.gnd.n5                           9.018e-13
+xfa.gnd.n6                           6.012e-13
+xfa.gnd.n7                           3.006e-13
+xfa.npci.n4                                  5
+xfa.npci.n0                                  5
+xfa.npci.n1                                  5
+xfa.npci                                     5
+xfa.npci.n2                                  5
+xfa.npci.n3                                  5
+xfa.nab.n4                                   5
+xfa.nab.n0                                   5
+xfa.nab.n1                                   5
+xfa.nab                                      5
+xfa.nab.n2                                   5
+xfa.nab.n3                                   5
+xfa.s.n1                                     5
+xfa.s.n0                                     5
+xfa.s.n2                                     5
+s                                            5
+xfa.co.n1                          1.29478e-08
+xfa.co.n2                          1.29478e-08
+co                                 1.29478e-08
+xfa.co.n0                          1.29477e-08
+xfa.nb_nab.n2                      1.29469e-08
+xfa.nb_nab.n0                       1.2947e-08
+xfa.nb_nab.n1                       1.2947e-08
+xfa.nb_nab                          1.2947e-08
+vci#branch                                   0
+vb#branch                          2.84217e-13
+va#branch                                    0
+vdd_src#branch                    -7.62803e-11
+
+ Reference value :  4.07140e-09 Reference value :  9.09640e-09 Reference value :  1.38625e-08 Reference value :  1.68775e-08 Reference value :  1.95825e-08 Reference value :  2.18975e-08 Reference value :  2.48425e-08 Reference value :  2.78675e-08 Reference value :  3.08576e-08 Reference value :  3.71426e-08 Reference value :  4.25426e-08 Reference value :  4.69676e-08 Reference value :  5.25475e-08 Reference value :  5.55375e-08 Reference value :  5.85925e-08
+No. of Data Rows : 12028
+tpdf_s              =  2.735213e-09 targ=  1.278521e-08 trig=  1.005000e-08
+tpdr_s              =  2.555430e-09 targ=  3.270543e-08 trig=  3.015000e-08
+Note: Simulation executed from .control section 

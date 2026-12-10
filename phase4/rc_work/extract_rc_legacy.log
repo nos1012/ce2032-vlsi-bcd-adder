@@ -1,0 +1,52 @@
+
+Magic 8.3 revision 105 - Compiled on Mon, 06 Dec 2021 22:32:27 +0200.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Input style lambda=1.0(gen): scaleFactor=100, multiplier=1
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Processing system .magicrc file
+Using technology "scmos", version 8.2.8
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Extraction style is now "lambda=0.5"
+Extracting full_adder_flat into full_adder_flat.ext:
+exttosim finished.
+Port: name = A exists, forcing drivepoint
+Location is (0, 157); drivepoint (8, 160)
+Port: name = B exists, forcing drivepoint
+Location is (0, 167); drivepoint (8, 170)
+Port: name = CI exists, forcing drivepoint
+Location is (0, 177); drivepoint (8, 180)
+Port: name = S exists, forcing drivepoint
+Location is (1172, 257); drivepoint (1172, 260)
+Port: name = CO exists, forcing drivepoint
+Location is (1172, 267); drivepoint (1172, 267)
+Port: name = VDD exists, forcing drivepoint
+Location is (10, 114); drivepoint (14, 122)
+Port: name = GND exists, forcing drivepoint
+Location is (0, 2); drivepoint (8, 8)
+Adding  CO; Tnew = 0.00ns,Told = 0.00ns
+Adding  a_946_40#; Tnew = 0.00ns,Told = 0.00ns
+Adding  S; Tnew = 0.00ns,Told = 0.00ns
+Adding  a_426_40#; Tnew = 0.00ns,Told = 0.00ns
+Adding  a_556_40#; Tnew = 0.00ns,Told = 0.00ns
+Adding  a_816_40#; Tnew = 0.00ns,Told = 0.00ns
+Adding  B; Tnew = 0.00ns,Told = 0.00ns
+Adding  VDD; Tnew = 0.00ns,Told = 0.00ns
+Adding  CI; Tnew = 0.00ns,Told = 0.00ns
+Adding  a_686_40#; Tnew = 0.00ns,Told = 0.00ns
+Adding  NP_NPCI; Tnew = 0.00ns,Told = 0.00ns
+Adding  a_166_40#; Tnew = 0.00ns,Told = 0.00ns
+Adding  NA_NAB; Tnew = 0.00ns,Told = 0.00ns
+Adding  A; Tnew = 0.00ns,Told = 0.00ns
+Total Nets: 23
+Nets extracted: 23 (1.000000)
+Nets output: 23 (1.000000)
+exttospice finished.

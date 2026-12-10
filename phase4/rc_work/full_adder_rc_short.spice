@@ -1,0 +1,75 @@
+* Resistances shorted; capacitances removed for topology-only LVS.
+.subckt full_adder_rc_short A B CI S CO VDD GND
+M1000 n7 A n8 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1001 n9 n10 n11 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1002 VDD CI n12 VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1003 GND B n13 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1004 GND n14 n15 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1005 n16 n10 n14 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1006 n17 B VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1007 GND n14 n9 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1008 n18 n8 n10 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1009 n19 n11 S GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1010 n20 n17 CO GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1011 n15 CI n12 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1012 VDD A n17 VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1013 GND B n21 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1014 n21 A n17 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1015 n8 n17 VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1016 n14 CI VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1017 VDD n17 n22 VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1018 S n12 VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1019 n10 n22 VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1020 VDD n10 n11 VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1021 CO n14 VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1022 VDD A n8 VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1023 GND n17 n7 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1024 n22 B VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1025 n12 n14 VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1026 VDD n10 n14 VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1027 GND CI n16 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1028 n11 n14 VDD VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1029 VDD n11 S VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1030 n13 n17 n22 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1031 VDD n8 n10 VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1032 VDD n17 CO VDD pfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1033 GND n22 n18 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1034 GND n12 n19 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+M1035 GND n14 n20 GND nfet w=3u l=1u
++  ad=0p pd=0u as=0p ps=0u
+.ends full_adder_rc_short
