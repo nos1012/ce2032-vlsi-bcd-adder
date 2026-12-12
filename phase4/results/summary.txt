@@ -1,0 +1,7 @@
+Phase IV PASS: DRC 0, LVS match, sized full adder truth table 8/8.
+CI-to-S C-PEX fall/rise (ns): 0.8987/0.8635 -> 0.5192/0.4772
+Four-bit delay (ns), in order CO rise/fall and S3 rise/fall:
+  Baseline C-PEX: 2.8493 / 2.7641 / 3.1918 / 3.2369
+  Sized C-PEX: 3.3812 / 3.1211 / 3.0138 / 3.1984
+  Carry width-only trial: 0.7050 / 0.6683 / 1.1093 / 1.1470
+Primary timing results use C-PEX. Legacy RC and carry width-only results are diagnostic.

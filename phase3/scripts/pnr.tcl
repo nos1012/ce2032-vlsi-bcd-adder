@@ -74,8 +74,8 @@ extract_parasitics -ext_model_file $plat/rcx_patterns.rules
 write_spef results/${top}.spef
 read_spef results/${top}.spef
 
-report_checks -path_delay max -group_count 3 -format full_clock_expanded -fields {slew cap input_pins fanout} -digits 3 > reports/sta_setup.rpt
-report_checks -path_delay min -group_count 3 -format full_clock_expanded -fields {slew cap input_pins fanout} -digits 3 > reports/sta_hold.rpt
+report_checks -path_delay max -group_path_count 3 -format full_clock_expanded -fields {slew cap input_pins fanout} -digits 3 > reports/sta_setup.rpt
+report_checks -path_delay min -group_path_count 3 -format full_clock_expanded -fields {slew cap input_pins fanout} -digits 3 > reports/sta_hold.rpt
 report_check_types -max_slew -max_capacitance -max_fanout -violators > reports/sta_design_rules.rpt
 report_wns > reports/wns.rpt
 report_tns > reports/tns.rpt

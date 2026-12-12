@@ -56,6 +56,17 @@ graph LR
 
 ---
 
+## Defense demo on Ubuntu
+
+From the repository root, run `python3 demo_layout.py` to open the Phase I
+waveform, the Phase II NAND2 and baseline full adder in Magic, the Phase III
+GDS in KLayout, and the Phase IV sized full adder in Magic. Install GTKWave,
+Magic and KLayout first. If no waveform exists, the demo generates one with
+Icarus Verilog in a temporary directory.
+
+Run `python3 demo_layout.py --logs-only` to print the layout measurements,
+Phase IV results, and report paths in the terminal.
+
 ## Run phases individually
 
 Start each command block from the repository root.
